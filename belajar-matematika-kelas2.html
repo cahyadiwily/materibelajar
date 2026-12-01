@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Belajar Matematika Kelas 2 – Persiapan Tes</title>
+<style>
+  :root{
+    --bg:#fff8e7; --ink:#2d2a32; --blue:#1e88e5; --green:#43a047; --red:#e53935;
+    --orange:#fb8c00; --purple:#8e24aa; --pink:#d81b60; --teal:#00897b; --yellow:#fdd835;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Comic Sans MS","Chalkboard SE","Segoe UI Rounded","Segoe UI",sans-serif;
+    font-size:19px;line-height:1.55}
+  header{background:linear-gradient(135deg,#42a5f5,#ab47bc);color:#fff;text-align:center;padding:28px 16px 22px}
+  header h1{margin:0;font-size:2em}
+  header p{margin:6px 0 0;font-size:1.05em}
+  nav{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.12);
+    display:flex;gap:8px;overflow-x:auto;padding:10px 12px}
+  nav a{flex:0 0 auto;text-decoration:none;color:#fff;padding:6px 14px;border-radius:999px;font-weight:bold;font-size:.85em}
+  main{max-width:980px;margin:0 auto;padding:18px 14px 80px}
+  .howto{background:#fff;border:3px dashed var(--orange);border-radius:18px;padding:14px 20px;margin-bottom:22px}
+  .howto ol{margin:6px 0 0;padding-left:24px}
+  .bab{margin:34px 0 10px;padding:12px 18px;border-radius:16px;color:#fff;font-size:1.4em;font-weight:bold}
+  .topik{background:#fff;border-radius:20px;padding:18px 20px;margin:16px 0;box-shadow:0 4px 12px rgba(0,0,0,.08);border-left:10px solid #ccc}
+  .topik h3{margin:0 0 8px;font-size:1.2em;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .no{display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:36px;border-radius:50%;color:#fff;font-size:.9em;padding:0 6px}
+  .tip{background:#e3f2fd;border-radius:12px;padding:10px 14px;margin:10px 0}
+  .tip::before{content:"💡 ";}
+  .ingat{background:#fff3e0;border-radius:12px;padding:10px 14px;margin:10px 0;border:2px solid #ffcc80}
+  .ingat::before{content:"⭐ Ingat: ";font-weight:bold}
+  .contoh{background:#f1f8e9;border-radius:12px;padding:10px 14px;margin:10px 0}
+  .contoh::before{content:"✏️ Contoh: ";font-weight:bold;color:var(--green)}
+  .row{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin:10px 0}
+  .cardmini{background:#fafafa;border:2px solid #eee;border-radius:14px;padding:10px;text-align:center;min-width:120px;flex:1}
+  .cardmini b{display:block}
+  .big{font-size:1.6em}
+  table.nt{border-collapse:collapse;margin:8px 0;font-size:1.05em}
+  table.nt th,table.nt td{border:2px solid #90caf9;padding:6px 16px;text-align:center}
+  table.nt th{background:#e3f2fd}
+  .hl{background:#fff59d;padding:0 4px;border-radius:4px}
+  .pl{color:var(--blue);font-weight:bold}
+  .st{color:var(--orange);font-weight:bold}
+  /* rak */
+  .rack{display:inline-block;background:#a1887f;padding:8px;border-radius:10px;margin:6px 0}
+  .shelf{background:#fff3e0;border-bottom:8px solid #6d4c41;padding:2px 8px;margin:4px 0;font-size:24px;letter-spacing:2px;min-height:42px;border-radius:4px}
+  /* balok puluhan satuan */
+  .blocks{display:inline-flex;gap:6px;align-items:flex-end;padding:8px;background:#fafafa;border-radius:10px;margin:6px 0}
+  .ten{display:grid;grid-template-rows:repeat(10,13px);gap:2px;padding:2px;background:#0d47a1;border-radius:3px}
+  .ten i{display:block;width:14px;background:#64b5f6}
+  .ones{display:grid;grid-template-columns:repeat(2,17px);gap:3px;margin-left:8px}
+  .ones i{display:block;width:17px;height:17px;background:#ffb74d;border:2px solid #e65100;border-radius:2px}
+  .nl{width:100%;max-width:640px;display:block;margin:6px 0}
+  .shp{display:inline-block;vertical-align:middle}
+  .shp svg{width:100%;height:auto;display:block}
+  /* meja */
+  .scene{display:flex;align-items:flex-end;gap:10px;flex-wrap:wrap;padding:12px;background:#e8f5e9;border-radius:14px;margin:8px 0;border-bottom:6px solid #8d6e63}
+  .mejaw{text-align:center;font-size:.8em}
+  .meja{width:90px;height:60px;position:relative}
+  .meja::before{content:"";position:absolute;top:0;left:0;right:0;height:12px;background:#8d5524;border-radius:4px}
+  .meja::after{content:"";position:absolute;top:12px;left:8px;right:8px;bottom:0;border-left:9px solid #a0522d;border-right:9px solid #a0522d}
+  .obj{font-size:42px;line-height:1}
+  .stack{display:flex;flex-direction:column;align-items:center}
+  .pat{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end;margin:8px 0}
+  .pat div{text-align:center;font-size:36px;line-height:1.1;background:#fff;border:2px solid #eee;border-radius:12px;padding:6px 8px;min-width:58px}
+  .pat small{display:block;font-size:12px;color:#666}
+  .pat .tanya{background:#fff59d;border-color:#fbc02d}
+  .bar{height:26px;border-radius:13px;margin:6px 0;color:#fff;font-size:.8em;padding-left:10px;line-height:26px;font-weight:bold}
+  .grp{font-size:28px;letter-spacing:3px;margin:4px 0}
+  .grp b{font-size:16px;letter-spacing:0;display:inline-block;width:90px}
+  /* latihan */
+  .bab,.topik{scroll-margin-top:64px}
+  .q{background:#fff;border-radius:20px;padding:16px 18px;margin:16px 0;box-shadow:0 4px 12px rgba(0,0,0,.08);border:3px solid transparent}
+  .q.okq{border-color:#a5d6a7}
+  .q.noq{border-color:#ef9a9a}
+  .qh{display:flex;gap:10px;align-items:center;margin-bottom:6px}
+  .qn{background:var(--purple);color:#fff;border-radius:50%;width:38px;height:38px;display:inline-flex;align-items:center;justify-content:center;font-weight:bold}
+  .kb{font-size:.7em;background:#eee;border-radius:999px;padding:2px 10px;color:#555}
+  .opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+  .opt{font:inherit;font-size:1em;text-align:left;background:#f5f5f5;border:3px solid #e0e0e0;border-radius:14px;padding:10px 12px;cursor:pointer;display:flex;align-items:center;gap:10px;color:inherit}
+  .opt:hover:not(:disabled){background:#e3f2fd;border-color:#90caf9}
+  .opt:disabled{cursor:default}
+  .opt .lt{background:#fff;border:2px solid #bbb;border-radius:50%;min-width:32px;height:32px;display:inline-flex;align-items:center;justify-content:center;font-weight:bold}
+  .opt .shp{width:70px}
+  .opt.benar{background:#c8e6c9;border-color:var(--green)}
+  .opt.salah{background:#ffcdd2;border-color:var(--red)}
+  .bahas{display:none;margin-top:10px;background:#fffde7;border-radius:12px;padding:10px 14px}
+  .skor{position:fixed;bottom:0;left:0;right:0;background:#4a148c;color:#fff;display:flex;align-items:center;gap:14px;padding:10px 16px;z-index:30;flex-wrap:wrap;justify-content:center}
+  .prog{flex:1;min-width:120px;max-width:340px;height:14px;background:rgba(255,255,255,.25);border-radius:7px;overflow:hidden}
+  .prog div{height:100%;width:0;background:#ffeb3b;transition:width .3s}
+  .btn{font:inherit;border:none;border-radius:999px;padding:8px 18px;font-weight:bold;cursor:pointer;font-size:.9em}
+  .btn.y{background:#ffeb3b;color:#4a148c}
+  .btn.w{background:#fff;color:#4a148c}
+  #hasil{display:none;background:#fff;border:4px solid var(--purple);border-radius:22px;padding:20px;text-align:center;margin:20px 0}
+  #hasil .nilai{font-size:3.4em;font-weight:bold;color:var(--purple)}
+  #hasil a{color:var(--blue)}
+  @media (max-width:640px){
+    body{font-size:17px}
+    .opts{grid-template-columns:1fr}
+    .shelf{font-size:20px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🧮 Ayo Belajar Matematika! 🎈</h1>
+  <p>Persiapan Tes Kelas 2 SD · Baca materinya dulu, lalu kerjakan latihannya ya! 💪</p>
+</header>
+
+<nav>
+  <a href="#bab1" style="background:var(--blue)">1. Bilangan</a>
+  <a href="#bab2" style="background:var(--green)">2. Tambah &amp; Kurang</a>
+  <a href="#bab3" style="background:var(--orange)">3. Bangun Datar</a>
+  <a href="#bab4" style="background:var(--purple)">4. Bangun Ruang</a>
+  <a href="#bab5" style="background:var(--teal)">5. Posisi &amp; Bandingkan</a>
+  <a href="#bab6" style="background:var(--pink)">6. Pola</a>
+  <a href="#latihan" style="background:#4a148c">✍️ Latihan Soal</a>
+</nav>
+
+<main>
+
+<div class="howto">
+  <b>📌 Cara belajar hari ini:</b>
+  <ol>
+    <li>Baca materi <b>Bab 1 sampai Bab 6</b> pelan-pelan (sambil ditemani Ayah/Ibu).</li>
+    <li>Kerjakan <b>Latihan Soal</b> di bawah. Klik jawaban yang menurutmu benar.</li>
+    <li>Kalau salah, baca penjelasannya. Di akhir, klik <b>"Lihat Nilaiku"</b> untuk tahu materi mana yang perlu diulang.</li>
+  </ol>
+</div>
+
+<!-- ================= BAB 1 ================= -->
+<div class="bab" id="bab1" style="background:var(--blue)">📘 Bab 1 · Bilangan &amp; Nilai Tempat</div>
+
+<div class="topik" id="k1" style="border-color:var(--blue)">
+  <h3><span class="no" style="background:var(--blue)">1</span> Menghitung Benda di Rak atau Wadah</h3>
+  <p>Kalau bendanya banyak, jangan dihitung satu-satu dari awal! Hitung <b>per baris berisi 10</b>.</p>
+  <div data-f="rack('🍎',[10,10,4])"></div>
+  <div class="contoh">Baris 1 = <b>10</b>, baris 2 = <b>20</b>, lalu sisanya: 21, 22, 23, <b>24</b>. Jadi ada <span class="hl">24 apel</span>.</div>
+  <div class="tip">Hitung loncat sepuluh: 10, 20, 30, 40, 50 … lalu lanjutkan hitung satu-satu untuk sisanya.</div>
+</div>
+
+<div class="topik" id="k2" style="border-color:var(--blue)">
+  <h3><span class="no" style="background:var(--blue)">2</span> Menuliskan Nilai Tempat dari Gambar</h3>
+  <p>Bilangan dua angka punya 2 tempat: <span class="pl">Puluhan</span> (kiri) dan <span class="st">Satuan</span> (kanan).</p>
+  <div class="row">
+    <div data-f="blocks(3,5)"></div>
+    <div>
+      <span class="pl">1 batang biru = 10 (puluhan)</span><br>
+      <span class="st">1 kotak oranye = 1 (satuan)</span>
+    </div>
+  </div>
+  <table class="nt">
+    <tr><th>Puluhan</th><th>Satuan</th><th>Bilangan</th></tr>
+    <tr><td class="pl">3</td><td class="st">5</td><td><b>35</b></td></tr>
+  </table>
+  <div class="contoh">35 = <span class="pl">3 puluhan</span> + <span class="st">5 satuan</span> = 30 + 5.</div>
+  <div class="ingat">Pada bilangan 35, angka <span class="pl">3</span> nilainya <b>30</b>, angka <span class="st">5</span> nilainya <b>5</b>.</div>
+  <div class="tip">Bonus: bilangan tiga angka, misalnya <b>245</b> = 2 <b>ratusan</b> + 4 puluhan + 5 satuan.</div>
+</div>
+
+<div class="topik" id="k3" style="border-color:var(--blue)">
+  <h3><span class="no" style="background:var(--blue)">3</span> Nilai Tempat pada Pengurangan</h3>
+  <p>Kurangi <span class="st">satuan dengan satuan</span>, lalu <span class="pl">puluhan dengan puluhan</span>.</p>
+  <table class="nt">
+    <tr><th></th><th>Puluhan</th><th>Satuan</th></tr>
+    <tr><td>57</td><td class="pl">5</td><td class="st">7</td></tr>
+    <tr><td>− 24</td><td class="pl">2</td><td class="st">4</td></tr>
+    <tr><td><b>Hasil</b></td><td class="pl">5 − 2 = 3</td><td class="st">7 − 4 = 3</td></tr>
+  </table>
+  <div class="contoh">57 − 24 = <span class="hl">33</span> (3 puluhan 3 satuan).</div>
+  <div class="contoh">45 dikurangi <b>2 puluhan</b> → puluhannya berkurang 2 → 4 − 2 = 2, satuan tetap 5 → <span class="hl">25</span>.</div>
+  <div class="ingat">"Dikurangi 2 puluhan" artinya dikurangi <b>20</b>. Yang berubah hanya angka puluhan!</div>
+</div>
+
+<div class="topik" id="k4" style="border-color:var(--blue)">
+  <h3><span class="no" style="background:var(--blue)">4</span> Mencari Bilangan yang Hilang</h3>
+  <p>Kadang hasilnya sudah diketahui, tapi ada bilangan yang hilang (□). Caranya:</p>
+  <div class="row">
+    <div class="cardmini"><b>□ + 5 = 12</b>Hitung: 12 − 5 = <span class="hl">7</span><br><small>Cek: 7 + 5 = 12 ✔</small></div>
+    <div class="cardmini"><b>9 + □ = 14</b>Hitung: 14 − 9 = <span class="hl">5</span><br><small>Cek: 9 + 5 = 14 ✔</small></div>
+    <div class="cardmini"><b>□ − 3 = 8</b>Hitung: 8 + 3 = <span class="hl">11</span><br><small>Cek: 11 − 3 = 8 ✔</small></div>
+  </div>
+  <div class="ingat">Soal <b>tambah</b> yang hilang → cari dengan <b>kurang</b>. Soal <b>kurang</b> (angka depan hilang) → cari dengan <b>tambah</b>. Selalu cek lagi!</div>
+  <div class="tip">Soal cerita: "Sebuah bilangan ditambah 6 hasilnya 15" artinya □ + 6 = 15 → 15 − 6 = 9.</div>
+</div>
+
+<!-- ================= BAB 2 ================= -->
+<div class="bab" id="bab2" style="background:var(--green)">📗 Bab 2 · Penjumlahan &amp; Pengurangan</div>
+
+<div class="topik" id="k10" style="border-color:var(--green)">
+  <h3><span class="no" style="background:var(--green)">10</span> Tambah &amp; Kurang Bilangan 1 sampai 20</h3>
+  <p><b>Trik "Genapkan 10"</b> — supaya cepat dan tidak salah:</p>
+  <div class="row">
+    <div class="cardmini"><b class="big">8 + 5 = ?</b>8 + <b>2</b> = 10<br>10 + <b>3</b> = <span class="hl">13</span><br><small>(5 dipecah jadi 2 dan 3)</small></div>
+    <div class="cardmini"><b class="big">15 − 7 = ?</b>15 − <b>5</b> = 10<br>10 − <b>2</b> = <span class="hl">8</span><br><small>(7 dipecah jadi 5 dan 2)</small></div>
+  </div>
+  <p><b>Teman 10</b> (hafalkan ya!): 1+9 · 2+8 · 3+7 · 4+6 · 5+5</p>
+  <p><b>Bilangan kembar:</b> 6+6=12 · 7+7=14 · 8+8=16 · 9+9=18 · 10+10=20</p>
+  <div class="tip">Untuk soal seperti 6 + 5 − 3, kerjakan dari <b>kiri ke kanan</b>: 6 + 5 = 11, lalu 11 − 3 = 8.</div>
+</div>
+
+<div class="topik" id="k11" style="border-color:var(--green)">
+  <h3><span class="no" style="background:var(--green)">11</span> Menghitung Selisih Benda</h3>
+  <p><b>Selisih</b> = berapa <b>lebihnya</b> kelompok yang banyak dibanding yang sedikit.</p>
+  <div data-f="grp('🍓',8,'Stroberi')+grp('🍊',5,'Jeruk')"></div>
+  <div class="contoh">Pasangkan satu-satu. Stroberi yang tidak punya pasangan ada 3. Jadi selisihnya 8 − 5 = <span class="hl">3</span>.</div>
+  <div class="ingat">Selisih = bilangan <b>besar − bilangan kecil</b>. Selisih selalu pakai <b>pengurangan</b>.</div>
+</div>
+
+<div class="topik" id="k14" style="border-color:var(--green)">
+  <h3><span class="no" style="background:var(--green)">14</span> Kalimat Matematika dari Panah Angka</h3>
+  <p>Panah pada garis bilangan menunjukkan kita <b>loncat</b>. Mulai dari <b>pangkal panah</b> (angka biru).</p>
+  <div data-f="nl(4,5)"></div>
+  <div class="contoh">Mulai di 4, loncat ke <b>kanan</b> 5 langkah, sampai di 9 → <span class="hl">4 + 5 = 9</span></div>
+  <div data-f="nl(13,-4)"></div>
+  <div class="contoh">Mulai di 13, loncat ke <b>kiri</b> 4 langkah, sampai di 9 → <span class="hl">13 − 4 = 9</span></div>
+  <div class="ingat">Panah ke <b>kanan ➡️ = tambah (+)</b>. Panah ke <b>kiri ⬅️ = kurang (−)</b>.</div>
+</div>
+
+<div class="topik" id="k16" style="border-color:var(--green)">
+  <h3><span class="no" style="background:var(--green)">16</span> Soal Cerita Pengurangan</h3>
+  <p>Langkahnya:</p>
+  <ol>
+    <li><b>Baca</b> soal pelan-pelan.</li>
+    <li><b>Cari angkanya</b> (biasanya ada 2 angka).</li>
+    <li><b>Cari kata kunci</b>. Kata ini berarti <b>dikurang</b>: <span class="hl">sisa, dimakan, diberikan, hilang, pecah, terbang, dijual, rusak, habis</span>.</li>
+    <li>Tulis kalimat matematika, lalu hitung.</li>
+  </ol>
+  <div class="contoh">Budi punya <b>14</b> kelereng. Sebanyak <b>5</b> kelereng <u>hilang</u>. Berapa <u>sisa</u> kelereng Budi?<br>
+  Kalimat matematika: 14 − 5 = 9. Jadi sisa kelereng Budi <span class="hl">9 kelereng</span>.</div>
+  <div class="tip">Jangan lupa tulis jawabannya lengkap dengan nama bendanya ya!</div>
+</div>
+
+<!-- ================= BAB 3 ================= -->
+<div class="bab" id="bab3" style="background:var(--orange)">📙 Bab 3 · Bangun Datar</div>
+
+<div class="topik" id="k5" style="border-color:var(--orange)">
+  <h3><span class="no" style="background:var(--orange)">5</span> Mengenal Segi Empat</h3>
+  <p><b>Segi empat</b> adalah bangun datar yang punya <b>4 sisi</b> dan <b>4 sudut (pojok)</b>.</p>
+  <div class="row">
+    <div class="cardmini"><span data-f="shape('persegi',80)"></span><b>Persegi ✅</b><small>4 sisinya sama panjang</small></div>
+    <div class="cardmini"><span data-f="shape('persegipanjang',100)"></span><b>Persegi Panjang ✅</b><small>2 sisi panjang, 2 sisi pendek</small></div>
+    <div class="cardmini"><span data-f="shape('segitiga',80)"></span><b>Segitiga ❌</b><small>hanya 3 sisi</small></div>
+    <div class="cardmini"><span data-f="shape('lingkaran',80)"></span><b>Lingkaran ❌</b><small>tidak punya sudut</small></div>
+  </div>
+  <div class="tip">Benda berbentuk segi empat: buku 📖, papan tulis, pintu 🚪, jendela, ubin lantai, layar TV 📺.</div>
+</div>
+
+<div class="topik" id="k6" style="border-color:var(--orange)">
+  <h3><span class="no" style="background:var(--orange)">6</span> Menyusun Bangun Datar Menjadi Bentuk Baru</h3>
+  <div class="row">
+    <div class="cardmini"><span data-f="combo('2seg')"></span><b>2 segitiga → persegi</b></div>
+    <div class="cardmini"><span data-f="combo('2per')"></span><b>2 persegi → persegi panjang</b></div>
+    <div class="cardmini"><span data-f="combo('rumah')"></span><b>segitiga + persegi → rumah 🏠</b></div>
+  </div>
+  <div class="ingat">Bangun datar bisa digabung menjadi bentuk baru, seperti menyusun puzzle 🧩.</div>
+</div>
+
+<div class="topik" id="k17" style="border-color:var(--orange)">
+  <h3><span class="no" style="background:var(--orange)">17</span> Bangun Datar Penyusun Gambar</h3>
+  <p>Perhatikan bagian-bagian gambar, lalu sebutkan bentuknya.</p>
+  <div class="row">
+    <div class="cardmini"><span data-f="pic('rumah',190)"></span></div>
+    <div style="flex:2;min-width:220px">
+      🔺 Atap = <b>segitiga</b><br>
+      🟥 Dinding = <b>persegi</b><br>
+      🚪 Pintu = <b>persegi panjang</b><br>
+      🪟 Jendela = <b>persegi</b>
+    </div>
+  </div>
+  <div class="row">
+    <div class="cardmini"><span data-f="pic('eskrim',110)"></span></div>
+    <div style="flex:2;min-width:220px">🍨 Es krim = <b>lingkaran</b> (atas) + <b>segitiga</b> (cone)</div>
+  </div>
+</div>
+
+<!-- ================= BAB 4 ================= -->
+<div class="bab" id="bab4" style="background:var(--purple)">📕 Bab 4 · Bangun Ruang</div>
+
+<div class="topik" id="k12" style="border-color:var(--purple)">
+  <h3><span class="no" style="background:var(--purple)">12</span> Nama-Nama Bangun Ruang</h3>
+  <p>Bangun ruang adalah bangun yang <b>berisi / bervolume</b> (bisa dipegang dari semua sisi).</p>
+  <div class="row">
+    <div class="cardmini"><span data-f="shape('kubus',90)"></span><b>Kubus</b><small>dadu 🎲</small></div>
+    <div class="cardmini"><span data-f="shape('balok',100)"></span><b>Balok</b><small>kardus, lemari, batu bata</small></div>
+    <div class="cardmini"><span data-f="shape('tabung',80)"></span><b>Tabung</b><small>kaleng 🥫, gelas</small></div>
+    <div class="cardmini"><span data-f="shape('kerucut',80)"></span><b>Kerucut</b><small>cone es krim, topi ulang tahun 🥳</small></div>
+    <div class="cardmini"><span data-f="shape('bola',80)"></span><b>Bola</b><small>bola ⚽, kelereng</small></div>
+    <div class="cardmini"><span data-f="shape('limas',90)"></span><b>Limas</b><small>piramida</small></div>
+  </div>
+  <div class="tip">Jangan tertukar! <b>Persegi</b> itu bangun datar, <b>kubus</b> itu bangun ruang. <b>Lingkaran</b> itu datar, <b>bola</b> itu ruang.</div>
+</div>
+
+<div class="topik" id="k15" style="border-color:var(--purple)">
+  <h3><span class="no" style="background:var(--purple)">15</span> Benda Berbentuk Kubus</h3>
+  <p><b>Kubus</b> punya <b>6 sisi</b> berbentuk <b>persegi yang sama besar</b>.</p>
+  <div class="row">
+    <div class="cardmini"><span class="big">🎲</span><b>Dadu ✅</b></div>
+    <div class="cardmini"><span class="big">🧊</span><b>Es batu ✅</b></div>
+    <div class="cardmini"><span class="big">🟨</span><b>Rubik ✅</b></div>
+    <div class="cardmini"><span class="big">🎁</span><b>Kotak kado kubus ✅</b></div>
+  </div>
+  <div class="row">
+    <div class="cardmini"><span class="big">⚽</span><b>Bola ❌</b><small>(bola)</small></div>
+    <div class="cardmini"><span class="big">🥫</span><b>Kaleng ❌</b><small>(tabung)</small></div>
+    <div class="cardmini"><span class="big">📦</span><b>Kardus panjang ❌</b><small>(balok)</small></div>
+  </div>
+</div>
+
+<!-- ================= BAB 5 ================= -->
+<div class="bab" id="bab5" style="background:var(--teal)">📒 Bab 5 · Posisi Benda &amp; Membandingkan</div>
+
+<div class="topik" id="k7" style="border-color:var(--teal)">
+  <h3><span class="no" style="background:var(--teal)">7</span> Posisi Benda (di antara meja)</h3>
+  <div data-f="scene(['M:Meja A','🐱','M:Meja B'])"></div>
+  <div class="contoh">Kucing 🐱 berada <span class="hl">di antara</span> Meja A dan Meja B.</div>
+  <div class="row">
+    <div class="cardmini"><div class="stack"><span class="obj">📚</span><div class="meja"></div></div><b>di atas meja</b></div>
+    <div class="cardmini"><div class="stack" style="position:relative"><div class="meja"></div><span style="position:absolute;bottom:0;font-size:28px">🐶</span></div><b>di bawah meja</b></div>
+    <div class="cardmini"><span class="obj">🧍🌳</span><b>di samping pohon</b></div>
+  </div>
+  <div class="ingat"><b>Di antara</b> = berada di <b>tengah-tengah dua benda</b>. Lihat benda di sebelah kiri dan kanannya!</div>
+</div>
+
+<div class="topik" id="k9" style="border-color:var(--teal)">
+  <h3><span class="no" style="background:var(--teal)">9</span> Membandingkan Benda</h3>
+  <div class="row">
+    <div class="cardmini" style="flex:2"><b>Panjang – Pendek</b>
+      <div class="bar" style="width:90%;background:#e53935">Pita merah (lebih panjang)</div>
+      <div class="bar" style="width:50%;background:#1e88e5">Pita biru</div>
+    </div>
+    <div class="cardmini"><span class="big">🦒 🐕</span><b>Tinggi – Rendah</b><small>jerapah lebih tinggi</small></div>
+    <div class="cardmini"><span class="big">🐘 🐭</span><b>Berat – Ringan</b><small>gajah lebih berat</small></div>
+    <div class="cardmini"><span class="big">🍉 🍒</span><b>Besar – Kecil</b><small>semangka lebih besar</small></div>
+  </div>
+  <p><b>Membandingkan bilangan:</b></p>
+  <table class="nt">
+    <tr><th>Tanda</th><th>Dibaca</th><th>Contoh</th></tr>
+    <tr><td class="big">&gt;</td><td>lebih dari</td><td>9 &gt; 4</td></tr>
+    <tr><td class="big">&lt;</td><td>kurang dari</td><td>3 &lt; 7</td></tr>
+    <tr><td class="big">=</td><td>sama dengan</td><td>5 = 5</td></tr>
+  </table>
+  <div class="tip">Bayangkan tanda &gt; dan &lt; itu <b>mulut buaya 🐊</b> yang lapar. Mulutnya selalu <b>membuka ke bilangan yang lebih besar</b>!</div>
+</div>
+
+<!-- ================= BAB 6 ================= -->
+<div class="bab" id="bab6" style="background:var(--pink)">📓 Bab 6 · Pola</div>
+
+<div class="topik" id="k8" style="border-color:var(--pink)">
+  <h3><span class="no" style="background:var(--pink)">8</span> Pola Gerakan Anak</h3>
+  <p>Gerakan yang <b>diulang-ulang</b> dengan urutan yang sama disebut <b>pola</b>.</p>
+  <div data-f="pat([['🙋','1 tangan'],['🙆','2 tangan'],['🙋','1 tangan'],['🙆','2 tangan'],['🙋','1 tangan'],['❓','']])"></div>
+  <div class="contoh">Polanya: 🙋 🙆 lalu diulang. Setelah 🙋 pasti <span class="hl">🙆 (2 tangan di atas kepala)</span>.</div>
+  <div data-f="pat([['👏','tepuk'],['👏','tepuk'],['🦶','hentak'],['👏','tepuk'],['👏','tepuk'],['🦶','hentak']])"></div>
+  <div class="tip">Cari <b>kelompok gerakan yang berulang</b>, misalnya "tepuk, tepuk, hentak". Lalu lanjutkan urutannya.</div>
+</div>
+
+<div class="topik" id="k13" style="border-color:var(--pink)">
+  <h3><span class="no" style="background:var(--pink)">13</span> Menentukan Gambar Berdasarkan Pola</h3>
+  <div data-f="pat([['🍎'],['🍌'],['🍎'],['🍌'],['🍎'],['❓']])"></div>
+  <div class="contoh">Pola 🍎🍌 berulang. Gambar selanjutnya <span class="hl">🍌</span>.</div>
+  <div data-f="pat([['⭐'],['⭐'],['🌙'],['⭐'],['⭐'],['🌙'],['⭐'],['❓']])"></div>
+  <div class="contoh">Pola ⭐⭐🌙 berulang. Setelah satu ⭐, gambar selanjutnya <span class="hl">⭐</span>.</div>
+  <div class="ingat">Lingkari kelompok yang berulang dengan jarimu: <b>[⭐⭐🌙] [⭐⭐🌙] [⭐ ?]</b></div>
+</div>
+
+<!-- ================= LATIHAN ================= -->
+<div class="bab" id="latihan" style="background:#4a148c">✍️ Latihan Soal (50 soal)</div>
+<p>Klik jawaban yang benar. Setelah diklik, jawaban tidak bisa diganti. Semangat! 🌟</p>
+<div id="soal"></div>
+
+<div id="hasil"></div>
+
+</main>
+
+<div class="skor">
+  <span>✅ Benar: <b id="sb">0</b></span>
+  <span>📝 Dijawab: <b id="sd">0</b>/<b id="st">0</b></span>
+  <div class="prog"><div id="pg"></div></div>
+  <button class="btn y" onclick="lihatNilai()">Lihat Nilaiku</button>
+  <button class="btn w" onclick="ulangi()">Ulangi</button>
+</div>
+
+<script>
+/* ---------- Gambar-gambar ---------- */
+let mk = 0;
+const S = 'stroke="#37474f" stroke-width="3" stroke-linejoin="round"';
+const SH = {
+  persegi: `<svg viewBox="0 0 100 100"><rect x="15" y="15" width="70" height="70" fill="#4fc3f7" ${S}/></svg>`,
+  persegipanjang: `<svg viewBox="0 0 120 100"><rect x="8" y="28" width="104" height="48" fill="#81c784" ${S}/></svg>`,
+  segitiga: `<svg viewBox="0 0 100 100"><polygon points="50,10 92,88 8,88" fill="#ffb74d" ${S}/></svg>`,
+  lingkaran: `<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="#f06292" ${S}/></svg>`,
+  segilima: `<svg viewBox="0 0 100 100"><polygon points="50,8 92,40 76,90 24,90 8,40" fill="#ba68c8" ${S}/></svg>`,
+  kubus: `<svg viewBox="0 0 120 120"><rect x="15" y="42" width="60" height="60" fill="#ffd54f" ${S}/><polygon points="15,42 42,17 102,17 75,42" fill="#ffe082" ${S}/><polygon points="75,42 102,17 102,77 75,102" fill="#ffb300" ${S}/></svg>`,
+  balok: `<svg viewBox="0 0 130 110"><rect x="8" y="45" width="85" height="50" fill="#90caf9" ${S}/><polygon points="8,45 35,22 120,22 93,45" fill="#bbdefb" ${S}/><polygon points="93,45 120,22 120,72 93,95" fill="#42a5f5" ${S}/></svg>`,
+  tabung: `<svg viewBox="0 0 120 120"><path d="M30 25 L30 95 A30 10 0 0 0 90 95 L90 25 Z" fill="#a5d6a7" ${S}/><ellipse cx="60" cy="25" rx="30" ry="10" fill="#c8e6c9" ${S}/></svg>`,
+  kerucut: `<svg viewBox="0 0 120 120"><path d="M60 10 L30 95 A30 10 0 0 0 90 95 Z" fill="#ffab91" ${S}/><path d="M30 95 A30 10 0 0 1 90 95" fill="none" stroke="#37474f" stroke-width="2" stroke-dasharray="5,4"/></svg>`,
+  bola: `<svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="45" fill="#ef5350" ${S}/><ellipse cx="45" cy="42" rx="14" ry="9" fill="#fff" opacity=".55"/></svg>`,
+  limas: `<svg viewBox="0 0 120 110"><polygon points="12,92 75,92 60,12" fill="#ffcc80" ${S}/><polygon points="75,92 108,72 60,12" fill="#ffa726" ${S}/></svg>`
+};
+function shape(n, w){ return `<span class="shp" style="width:${w||80}px">${SH[n]}</span>`; }
+
+const PIC = {
+  rumah: `<svg viewBox="0 0 200 190"><polygon points="20,72 100,12 180,72" fill="#ef5350" ${S}/><rect x="45" y="72" width="110" height="110" fill="#fff59d" ${S}/><rect x="62" y="117" width="34" height="65" fill="#8d6e63" ${S}/><rect x="112" y="92" width="28" height="28" fill="#81d4fa" ${S}/></svg>`,
+  eskrim: `<svg viewBox="0 0 120 150"><polygon points="28,55 92,55 60,142" fill="#ffb74d" ${S}/><circle cx="60" cy="45" r="32" fill="#f48fb1" ${S}/></svg>`
+};
+function pic(n, w){ return `<span class="shp" style="width:${w}px">${PIC[n]}</span>`; }
+
+function combo(t){
+  const c = {
+    '2seg': `<svg viewBox="0 0 275 95"><polygon points="5,15 70,15 5,80" fill="#ffb74d" ${S}/><text x="76" y="56" font-size="26">+</text><polygon points="165,15 165,80 100,80" fill="#4fc3f7" ${S}/><text x="174" y="56" font-size="26">=</text><polygon points="200,15 265,15 200,80" fill="#ffb74d" ${S}/><polygon points="265,15 265,80 200,80" fill="#4fc3f7" ${S}/></svg>`,
+    '2per': `<svg viewBox="0 0 260 100"><rect x="5" y="25" width="50" height="50" fill="#81c784" ${S}/><text x="62" y="58" font-size="26">+</text><rect x="85" y="25" width="50" height="50" fill="#ce93d8" ${S}/><text x="142" y="58" font-size="26">=</text><rect x="160" y="25" width="50" height="50" fill="#81c784" ${S}/><rect x="210" y="25" width="50" height="50" fill="#ce93d8" ${S}/></svg>`,
+    'rumah': `<svg viewBox="0 0 120 120"><polygon points="10,50 60,10 110,50" fill="#ef5350" ${S}/><rect x="25" y="50" width="70" height="65" fill="#fff59d" ${S}/></svg>`
+  };
+  return `<span class="shp" style="width:${t==='rumah'?100:230}px">${c[t]}</span>`;
+}
+
+function rack(e, c){
+  return '<div class="rack">' + c.map(n => '<div class="shelf">' + e.repeat(n) + '</div>').join('') + '</div>';
+}
+function blocks(t, o){
+  let h = '<div class="blocks">';
+  for (let i = 0; i < t; i++) h += '<div class="ten">' + '<i></i>'.repeat(10) + '</div>';
+  h += '<div class="ones">' + '<i></i>'.repeat(o) + '</div>';
+  return h + '</div>';
+}
+function grp(e, n, label){ return `<div class="grp"><b>${label}</b>${e.repeat(n)}</div>`; }
+
+function nl(s, j, lo, hi){
+  lo = lo || 0; hi = hi || 20;
+  const u = 29, p = 18, W = p * 2 + (hi - lo) * u, id = 'ar' + (mk++);
+  const X = v => p + (v - lo) * u;
+  let g = `<svg class="nl" viewBox="0 0 ${W} 100"><defs><marker id="${id}" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e53935"/></marker></defs>`;
+  g += `<line x1="${p - 12}" y1="70" x2="${W - p + 12}" y2="70" stroke="#333" stroke-width="2"/>`;
+  for (let v = lo; v <= hi; v++) {
+    const st = v === s;
+    g += `<line x1="${X(v)}" y1="64" x2="${X(v)}" y2="76" stroke="#333" stroke-width="2"/>`;
+    if (st) g += `<circle cx="${X(v)}" cy="70" r="5" fill="#1565c0"/>`;
+    g += `<text x="${X(v)}" y="94" text-anchor="middle" font-size="14" font-family="sans-serif" ${st ? 'font-weight="bold" fill="#1565c0"' : 'fill="#333"'}>${v}</text>`;
+  }
+  const x1 = X(s), x2 = X(s + j), xm = (x1 + x2) / 2;
+  g += `<path d="M${x1},66 Q${xm},-12 ${x2},64" fill="none" stroke="#e53935" stroke-width="3" marker-end="url(#${id})"/>`;
+  g += `<text x="${xm}" y="20" text-anchor="middle" font-size="16" font-weight="bold" fill="#e53935" font-family="sans-serif">${j > 0 ? '+' + j : '−' + (-j)}</text>`;
+  return g + '</svg>';
+}
+
+function scene(arr){
+  return '<div class="scene">' + arr.map(x => x.startsWith('M:')
+    ? `<div class="mejaw"><div class="meja"></div><b>${x.slice(2)}</b></div>`
+    : `<div class="obj">${x}</div>`).join('') + '</div>';
+}
+function pat(arr){
+  return '<div class="pat">' + arr.map(a => `<div class="${a[0] === '❓' ? 'tanya' : ''}">${a[0]}${a[1] !== undefined && a[1] !== '' ? '<small>' + a[1] + '</small>' : ''}</div>`).join('') + '</div>';
+}
+function bars(arr){ return arr.map(b => `<div class="bar" style="width:${b[1]}%;background:${b[2]}">${b[0]}</div>`).join(''); }
+function tbl(a, b){
+  const pa = Math.floor(a / 10), sa = a % 10, pb = Math.floor(b / 10), sb = b % 10;
+  return `<table class="nt"><tr><th></th><th>Puluhan</th><th>Satuan</th></tr><tr><td>${a}</td><td class="pl">${pa}</td><td class="st">${sa}</td></tr><tr><td>− ${b}</td><td class="pl">${pb}</td><td class="st">${sb}</td></tr></table>`;
+}
+
+/* ---------- Soal ---------- */
+const sceneMeja = scene(['🪴', 'M:Meja A', '🎒', 'M:Meja B', '⚽', 'M:Meja C']);
+const Q = [
+  {k:1, q:'Ada berapa apel 🍎 di rak ini?' + rack('🍎',[10,10,5]), o:['15','25','30','35'], a:1, b:'Hitung per baris: 10, 20, lalu 21, 22, 23, 24, 25. Jadi ada 25 apel.'},
+  {k:1, q:'Berapa banyak telur 🥚 di dalam wadah?' + rack('🥚',[10,10,10,7]), o:['37','27','47','34'], a:0, b:'10, 20, 30, lalu tambah 7 → 37 telur.'},
+  {k:2, q:'Bilangan yang ditunjukkan gambar adalah ...' + blocks(4,6), o:['64','10','46','40'], a:2, b:'4 batang puluhan = 40, 6 kotak satuan = 6. Jadi 40 + 6 = 46.'},
+  {k:2, q:'Perhatikan gambar! Nilai tempatnya adalah ...' + blocks(2,9), o:['2 puluhan 9 satuan','9 puluhan 2 satuan','2 puluhan 0 satuan','11 satuan'], a:0, b:'Ada 2 batang (2 puluhan) dan 9 kotak (9 satuan). Bilangannya 29.'},
+  {k:2, q:'Bilangan <b>58</b> terdiri dari ...', o:['8 puluhan 5 satuan','5 puluhan 8 satuan','50 puluhan 8 satuan','5 puluhan 0 satuan'], a:1, b:'Angka kiri (5) = puluhan, angka kanan (8) = satuan.'},
+  {k:2, q:'Pada bilangan <b>73</b>, angka <b>7</b> menempati nilai tempat ...', o:['satuan','ratusan','puluhan','ribuan'], a:2, b:'Angka 7 di sebelah kiri → puluhan. Nilainya 70.'},
+  {k:3, q:'Hitunglah dengan nilai tempat! <b>68 − 25 = ...</b>' + tbl(68,25), o:['33','43','93','42'], a:1, b:'Puluhan: 6 − 2 = 4. Satuan: 8 − 5 = 3. Hasilnya 43.'},
+  {k:3, q:'Bilangan <b>59</b> dikurangi <b>3 puluhan</b> hasilnya ...', o:['56','39','29','26'], a:2, b:'3 puluhan = 30. Puluhan 5 − 3 = 2, satuan tetap 9 → 29.'},
+  {k:3, q:'Dari gambar ini diambil <b>1 puluhan dan 2 satuan</b>. Sisanya adalah ...' + blocks(4,7), o:['35','25','36','57'], a:0, b:'Gambar = 47. Puluhan 4 − 1 = 3, satuan 7 − 2 = 5 → 35.'},
+  {k:4, q:'Sebuah bilangan ditambah 6 hasilnya 15. Bilangan itu adalah ...', o:['21','8','10','9'], a:3, b:'□ + 6 = 15 → 15 − 6 = 9. Cek: 9 + 6 = 15 ✔'},
+  {k:4, q:'<b class="big">□ − 4 = 12</b><br>Angka di dalam kotak adalah ...', o:['16','8','14','12'], a:0, b:'Pengurangan, angka depan hilang → tambah: 12 + 4 = 16. Cek: 16 − 4 = 12 ✔'},
+  {k:4, q:'<b class="big">7 + □ = 20</b><br>Angka di dalam kotak adalah ...', o:['27','13','12','14'], a:1, b:'20 − 7 = 13. Cek: 7 + 13 = 20 ✔'},
+  {k:5, q:'Manakah gambar <b>segi empat</b>?', o:[shape('segitiga',60)+' segitiga', shape('lingkaran',60)+' lingkaran', shape('persegipanjang',70)+' persegi panjang', shape('segilima',60)+' segi lima'], a:2, b:'Persegi panjang punya 4 sisi dan 4 sudut, jadi termasuk segi empat.'},
+  {k:5, q:'Bangun segi empat memiliki ... sisi.', o:['3','4','5','0'], a:1, b:'Segi EMPAT = 4 sisi.'},
+  {k:5, q:'Benda berikut yang berbentuk segi empat adalah ...', o:['🍕 potongan pizza','🕐 jam dinding bundar','📖 buku','🍩 donat'], a:2, b:'Buku punya 4 sisi dan 4 sudut. Pizza = segitiga, jam & donat = lingkaran.'},
+  {k:6, q:'Dua segitiga disusun seperti gambar. Bangun baru yang terbentuk adalah ...' + combo('2seg'), o:['lingkaran','persegi','segi lima','segitiga'], a:1, b:'Dua segitiga yang digabung membentuk persegi.'},
+  {k:6, q:'Dua persegi sama besar disusun berdampingan. Bangun baru yang terbentuk adalah ...' + combo('2per'), o:['persegi panjang','segitiga','lingkaran','kubus'], a:0, b:'Dua persegi berdampingan menjadi persegi panjang.'},
+  {k:6, q:'Segitiga diletakkan di atas persegi akan membentuk gambar ...', o:['🍦 es krim','🏠 rumah','⚽ bola','🌙 bulan'], a:1, b:'Segitiga = atap, persegi = dinding → rumah.'},
+  {k:7, q:'Kucing berada di ... dua meja.' + scene(['M:Meja','🐱','M:Meja']), o:['atas','bawah','antara','dalam'], a:2, b:'Kucing ada di tengah-tengah dua meja → di antara.'},
+  {k:7, q:'Perhatikan gambar!' + sceneMeja + 'Benda yang berada <b>di antara Meja B dan Meja C</b> adalah ...', o:['🪴 pot bunga','🎒 tas','⚽ bola','📚 buku'], a:2, b:'Lihat di tengah Meja B dan Meja C: ada bola ⚽.'},
+  {k:7, q:'Perhatikan gambar!' + sceneMeja + 'Tas 🎒 berada di antara ...', o:['Meja A dan Meja B','Meja B dan Meja C','Meja A dan Meja C','di atas Meja A'], a:0, b:'Tas berada di tengah Meja A dan Meja B.'},
+  {k:8, q:'Perhatikan pola gerakan anak! Gerakan selanjutnya adalah ...' + pat([['🙋','1 tangan'],['🙆','2 tangan'],['🙋','1 tangan'],['🙆','2 tangan'],['🙋','1 tangan'],['❓','']]), o:['🙋 angkat satu tangan','🙆 dua tangan di atas kepala','🙇 membungkuk','🧍 diam'], a:1, b:'Polanya 🙋🙆 berulang. Setelah 🙋 → 🙆.'},
+  {k:8, q:'Perhatikan pola gerakan! Gerakan selanjutnya adalah ...' + pat([['👏','tepuk'],['👏','tepuk'],['🦶','hentak'],['👏','tepuk'],['👏','tepuk'],['🦶','hentak'],['👏','tepuk'],['❓','']]), o:['🦶 hentak kaki','👏 tepuk tangan','🙋 angkat tangan','🙇 membungkuk'], a:1, b:'Pola: tepuk, tepuk, hentak. Setelah satu tepuk → tepuk lagi.'},
+  {k:9, q:'Pita mana yang <b>paling panjang</b>?' + bars([['Pita A',90,'#e53935'],['Pita B',50,'#1e88e5'],['Pita C',70,'#43a047']]), o:['Pita A','Pita B','Pita C','Semua sama'], a:0, b:'Pita A (merah) paling panjang.'},
+  {k:9, q:'<span class="big">🐘 🐭</span><br>Pernyataan yang benar adalah ...', o:['Tikus lebih berat dari gajah','Gajah lebih ringan dari tikus','Gajah lebih berat dari tikus','Gajah dan tikus sama berat'], a:2, b:'Gajah jauh lebih besar dan berat daripada tikus.'},
+  {k:9, q:'<b class="big">14 ... 11</b><br>Tanda yang tepat adalah ...', o:['&lt;','&gt;','='], a:1, b:'14 lebih dari 11, jadi 14 &gt; 11. Mulut buaya menghadap 14.'},
+  {k:10, q:'<b class="big">8 + 7 = ...</b>', o:['14','16','15','13'], a:2, b:'8 + 2 = 10, lalu 10 + 5 = 15.'},
+  {k:10, q:'<b class="big">17 − 9 = ...</b>', o:['8','7','9','6'], a:0, b:'17 − 7 = 10, lalu 10 − 2 = 8.'},
+  {k:10, q:'<b class="big">9 + 9 = ...</b>', o:['17','19','16','18'], a:3, b:'Bilangan kembar: 9 + 9 = 18.'},
+  {k:10, q:'<b class="big">20 − 12 = ...</b>', o:['12','8','9','7'], a:1, b:'20 − 10 = 10, lalu 10 − 2 = 8.'},
+  {k:10, q:'<b class="big">6 + 5 − 3 = ...</b>', o:['14','9','8','2'], a:2, b:'Kerjakan dari kiri: 6 + 5 = 11, lalu 11 − 3 = 8.'},
+  {k:11, q:'Berapa selisih banyak stroberi dan jeruk?' + grp('🍓',9,'Stroberi') + grp('🍊',5,'Jeruk'), o:['14','4','5','3'], a:1, b:'Selisih = 9 − 5 = 4.'},
+  {k:11, q:'Berapa selisih banyak mobil dan sepeda?' + grp('🚗',12,'Mobil') + grp('🚲',7,'Sepeda'), o:['5','19','6','4'], a:0, b:'Selisih = 12 − 7 = 5.'},
+  {k:12, q:'Nama bangun ruang di bawah ini adalah ...<br>' + shape('tabung',110), o:['kubus','kerucut','tabung','bola'], a:2, b:'Bentuknya seperti kaleng → tabung.'},
+  {k:12, q:'Nama bangun ruang di bawah ini adalah ...<br>' + shape('kerucut',110), o:['kerucut','limas','tabung','balok'], a:0, b:'Alasnya lingkaran dan ujungnya lancip → kerucut.'},
+  {k:12, q:'Nama bangun ruang di bawah ini adalah ...<br>' + shape('balok',130), o:['kubus','balok','persegi panjang','tabung'], a:1, b:'Bentuknya memanjang seperti kardus → balok. (Persegi panjang itu bangun datar.)'},
+  {k:13, q:'Gambar selanjutnya adalah ...' + pat([['⭐'],['🌙'],['⭐'],['🌙'],['⭐'],['❓']]), o:['⭐','🌙','☀️','🌈'], a:1, b:'Pola ⭐🌙 berulang. Setelah ⭐ → 🌙.'},
+  {k:13, q:'Gambar selanjutnya adalah ...' + pat([['🔺'],['🔺'],['🟦'],['🔺'],['🔺'],['🟦'],['🔺'],['❓']]), o:['🟦','🔴','🔺','⭐'], a:2, b:'Pola 🔺🔺🟦 berulang. Setelah satu 🔺 → 🔺 lagi.'},
+  {k:13, q:'Gambar selanjutnya adalah ...' + pat([['🍎'],['🍌'],['🍇'],['🍎'],['🍌'],['🍇'],['🍎'],['❓']]), o:['🍎','🍌','🍇','🍊'], a:1, b:'Pola 🍎🍌🍇 berulang. Setelah 🍎 → 🍌.'},
+  {k:14, q:'Kalimat matematika yang sesuai dengan panah angka adalah ...' + nl(6,5), o:['6 − 5 = 1','6 + 5 = 11','5 + 5 = 10','11 + 6 = 17'], a:1, b:'Mulai di 6, loncat ke kanan 5 → sampai 11. Jadi 6 + 5 = 11.'},
+  {k:14, q:'Kalimat matematika yang sesuai dengan panah angka adalah ...' + nl(14,-6), o:['14 + 6 = 20','8 − 6 = 2','14 − 6 = 8','14 − 5 = 9'], a:2, b:'Mulai di 14, loncat ke kiri 6 → sampai 8. Jadi 14 − 6 = 8.'},
+  {k:14, q:'Kalimat matematika yang sesuai dengan panah angka adalah ...' + nl(9,8), o:['9 + 8 = 17','9 − 8 = 1','8 + 8 = 16','9 + 9 = 18'], a:0, b:'Mulai di 9, loncat ke kanan 8 → sampai 17. Jadi 9 + 8 = 17.'},
+  {k:15, q:'Benda yang berbentuk <b>kubus</b> adalah ...', o:['⚽ bola','🎲 dadu','🥫 kaleng','🍦 cone es krim'], a:1, b:'Dadu punya 6 sisi persegi yang sama besar → kubus.'},
+  {k:15, q:'Benda yang <b>BUKAN</b> berbentuk kubus adalah ...', o:['🧊 es batu','🎲 dadu','🥫 kaleng susu','🟨 rubik'], a:2, b:'Kaleng susu berbentuk tabung, bukan kubus.'},
+  {k:16, q:'Ibu membeli <b>15</b> telur. Di jalan, <b>6</b> telur pecah. Berapa telur yang masih utuh?', o:['21','8','9','10'], a:2, b:'Kata kunci "pecah" → kurang. 15 − 6 = 9 telur.'},
+  {k:16, q:'Dina punya <b>18</b> balon 🎈. Sebanyak <b>7</b> balon terbang. Sisa balon Dina ada ...', o:['11','25','12','10'], a:0, b:'"Terbang" dan "sisa" → kurang. 18 − 7 = 11 balon.'},
+  {k:16, q:'Di dahan ada <b>20</b> burung 🐦. Lalu <b>8</b> burung terbang pergi. Berapa burung yang masih di dahan?', o:['28','13','11','12'], a:3, b:'20 − 8 = 12 burung.'},
+  {k:17, q:'Perhatikan gambar rumah! <b>Atap</b> rumah berbentuk ...<br>' + pic('rumah',170), o:['persegi','segitiga','lingkaran','persegi panjang'], a:1, b:'Atap rumah punya 3 sisi → segitiga.'},
+  {k:17, q:'Perhatikan gambar rumah! <b>Pintu</b> rumah berbentuk ...<br>' + pic('rumah',170), o:['segitiga','lingkaran','persegi panjang','segi lima'], a:2, b:'Pintu punya 2 sisi panjang dan 2 sisi pendek → persegi panjang.'},
+  {k:17, q:'Gambar es krim ini tersusun dari bangun datar ...<br>' + pic('eskrim',100), o:['persegi dan segitiga','lingkaran dan segitiga','lingkaran dan persegi','dua lingkaran'], a:1, b:'Bagian atas = lingkaran, cone = segitiga.'}
+];
+
+const judul = {1:'Menghitung benda di rak',2:'Nilai tempat dari gambar',3:'Nilai tempat pada pengurangan',4:'Mencari bilangan yang hilang',5:'Segi empat',6:'Menyusun bangun datar',7:'Posisi benda (di antara)',8:'Pola gerakan',9:'Membandingkan benda',10:'Tambah & kurang 1–20',11:'Selisih benda',12:'Nama bangun ruang',13:'Pola gambar',14:'Panah angka',15:'Benda berbentuk kubus',16:'Soal cerita pengurangan',17:'Bangun datar penyusun gambar'};
+
+let ans = {};
+function renderQuiz(){
+  document.getElementById('soal').innerHTML = Q.map((q, i) => `
+    <div class="q" id="q${i}">
+      <div class="qh"><span class="qn">${i + 1}</span><span class="kb">Materi no. ${q.k}</span></div>
+      <div class="qt">${q.q}</div>
+      <div class="opts">${q.o.map((o, j) => `<button class="opt" onclick="jawab(${i},${j})"><span class="lt">${'ABCD'[j]}</span><span>${o}</span></button>`).join('')}</div>
+      <div class="bahas"></div>
+    </div>`).join('');
+  document.getElementById('st').textContent = Q.length;
+}
+function jawab(i, j){
+  if (ans[i] !== undefined) return;
+  ans[i] = j;
+  const q = Q[i], el = document.getElementById('q' + i), bs = el.querySelectorAll('.opt');
+  bs.forEach(b => b.disabled = true);
+  bs[q.a].classList.add('benar');
+  const ok = j === q.a;
+  if (!ok) bs[j].classList.add('salah');
+  const bh = el.querySelector('.bahas');
+  bh.innerHTML = (ok ? '<b>🎉 Hebat, benar!</b> ' : '<b>😅 Belum tepat. Jawaban yang benar: ' + 'ABCD'[q.a] + '.</b> ') + q.b;
+  bh.style.display = 'block';
+  el.classList.add(ok ? 'okq' : 'noq');
+  upd();
+}
+function upd(){
+  const d = Object.keys(ans).length;
+  const b = Object.keys(ans).filter(i => ans[i] === Q[i].a).length;
+  document.getElementById('sb').textContent = b;
+  document.getElementById('sd').textContent = d;
+  document.getElementById('pg').style.width = (d / Q.length * 100) + '%';
+}
+function lihatNilai(){
+  const d = Object.keys(ans).length;
+  const benar = Object.keys(ans).filter(i => ans[i] === Q[i].a).length;
+  const nilai = Math.round(benar / Q.length * 100);
+  const salahK = [...new Set(Q.map((q, i) => (ans[i] === undefined || ans[i] !== q.a) ? q.k : null).filter(x => x))].sort((a, b) => a - b);
+  let pesan = nilai >= 90 ? '🏆 Luar biasa! Kamu siap untuk tes besok!' :
+              nilai >= 75 ? '🌟 Bagus sekali! Sedikit lagi sempurna.' :
+              nilai >= 50 ? '👍 Lumayan! Ayo ulangi materi yang masih salah.' :
+                            '💪 Jangan menyerah! Baca materinya lagi, lalu coba ulangi.';
+  let h = `<div>Nilaimu</div><div class="nilai">${nilai}</div><div>Benar ${benar} dari ${Q.length} soal (${d} dijawab)</div><p><b>${pesan}</b></p>`;
+  if (salahK.length) {
+    h += '<p>📚 Materi yang perlu dibaca lagi:</p><p>' + salahK.map(k => `<a href="#k${k}">No. ${k} – ${judul[k]}</a>`).join('<br>') + '</p>';
+  } else {
+    h += '<p>✨ Semua benar! Hebat sekali! ✨</p>';
+  }
+  const el = document.getElementById('hasil');
+  el.innerHTML = h; el.style.display = 'block';
+  el.scrollIntoView({behavior: 'smooth', block: 'center'});
+}
+function ulangi(){
+  ans = {}; renderQuiz(); upd();
+  document.getElementById('hasil').style.display = 'none';
+  document.getElementById('latihan').scrollIntoView({behavior: 'smooth'});
+}
+
+/* ---------- Isi gambar di materi ---------- */
+document.querySelectorAll('[data-f]').forEach(el => { el.innerHTML = eval(el.dataset.f); });
+renderQuiz(); upd();
+</script>
+</body>
+</html>
