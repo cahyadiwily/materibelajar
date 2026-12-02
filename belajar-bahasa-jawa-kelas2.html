@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sinau Basa Jawa Kelas 2 – Persiapan Tes</title>
+<style>
+  :root{
+    --ink:#2d2a32; --blue:#1e88e5; --green:#43a047; --red:#e53935;
+    --orange:#ef6c00; --purple:#8e24aa; --pink:#d81b60; --teal:#00897b; --brown:#6d4c41;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#fdf6e3;color:var(--ink);
+    font-family:"Comic Sans MS","Chalkboard SE","Segoe UI Rounded","Segoe UI",sans-serif;
+    font-size:19px;line-height:1.6}
+  header{background:linear-gradient(135deg,#8d6e63,#43a047);color:#fff;text-align:center;padding:28px 16px 22px}
+  header h1{margin:0;font-size:2em}
+  header p{margin:6px 0 0}
+  nav{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.12);
+    display:flex;gap:8px;overflow-x:auto;padding:10px 12px}
+  nav a{flex:0 0 auto;text-decoration:none;color:#fff;padding:6px 14px;border-radius:999px;font-weight:bold;font-size:.85em}
+  main{max-width:980px;margin:0 auto;padding:18px 14px 90px}
+  .howto{background:#fff;border:3px dashed var(--orange);border-radius:18px;padding:14px 20px;margin-bottom:22px}
+  .howto ol{margin:6px 0 0;padding-left:24px}
+  .bab{margin:34px 0 10px;padding:12px 18px;border-radius:16px;color:#fff;font-size:1.4em;font-weight:bold}
+  .bab,.topik{scroll-margin-top:64px}
+  .topik{background:#fff;border-radius:20px;padding:18px 20px;margin:16px 0;box-shadow:0 4px 12px rgba(0,0,0,.08);border-left:10px solid #ccc}
+  .topik h3{margin:0 0 8px;font-size:1.2em;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .no{display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:36px;border-radius:50%;color:#fff;font-size:.9em;padding:0 6px}
+  .id{color:#888;font-size:.85em;font-style:italic}
+  .tip{background:#e3f2fd;border-radius:12px;padding:10px 14px;margin:10px 0}
+  .tip::before{content:"💡 "}
+  .ingat{background:#fff3e0;border-radius:12px;padding:10px 14px;margin:10px 0;border:2px solid #ffcc80}
+  .ingat::before{content:"⭐ Elingana: ";font-weight:bold}
+  .wacan{background:#fffde7;border:3px solid #fbc02d;border-radius:18px;padding:14px 20px;margin:12px 0}
+  .wacan h4{margin:0 0 6px;text-align:center;font-size:1.15em;color:#6d4c41}
+  .wacan p{margin:6px 0;text-indent:28px}
+  .wacan .gb{text-align:center;font-size:40px;text-indent:0}
+  .row{display:flex;flex-wrap:wrap;gap:14px;align-items:stretch;margin:10px 0}
+  .cardmini{background:#fafafa;border:2px solid #eee;border-radius:14px;padding:10px;text-align:center;min-width:130px;flex:1}
+  .cardmini b{display:block}
+  .cardmini small{color:#666}
+  .big{font-size:2em;line-height:1.2}
+  table.tb{border-collapse:collapse;margin:8px 0;width:100%;font-size:.95em}
+  table.tb th,table.tb td{border:2px solid #c5e1a5;padding:6px 10px;text-align:left}
+  table.tb th{background:#f1f8e9}
+  .hl{background:#fff59d;padding:0 4px;border-radius:4px}
+  .kr{color:var(--purple);font-weight:bold}
+  .scene{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;padding:14px;background:#e8f5e9;border-radius:14px;margin:8px 0;font-size:46px;line-height:1.1;border-bottom:6px solid #8d6e63}
+  .scene small{font-size:14px;display:block;text-align:center;color:#555}
+  .kg{font-size:46px;line-height:1.1}
+  /* latihan */
+  .q{background:#fff;border-radius:20px;padding:16px 18px;margin:16px 0;box-shadow:0 4px 12px rgba(0,0,0,.08);border:3px solid transparent}
+  .q.okq{border-color:#a5d6a7}
+  .q.noq{border-color:#ef9a9a}
+  .qh{display:flex;gap:10px;align-items:center;margin-bottom:6px}
+  .qn{background:var(--brown);color:#fff;border-radius:50%;width:38px;height:38px;display:inline-flex;align-items:center;justify-content:center;font-weight:bold}
+  .kb{font-size:.7em;background:#eee;border-radius:999px;padding:2px 10px;color:#555}
+  .opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+  .opt{font:inherit;font-size:1em;text-align:left;background:#f5f5f5;border:3px solid #e0e0e0;border-radius:14px;padding:10px 12px;cursor:pointer;display:flex;align-items:center;gap:10px;color:inherit}
+  .opt:hover:not(:disabled){background:#f1f8e9;border-color:#aed581}
+  .opt:disabled{cursor:default}
+  .opt .lt{background:#fff;border:2px solid #bbb;border-radius:50%;min-width:32px;height:32px;display:inline-flex;align-items:center;justify-content:center;font-weight:bold}
+  .opt.benar{background:#c8e6c9;border-color:var(--green)}
+  .opt.salah{background:#ffcdd2;border-color:var(--red)}
+  .bahas{display:none;margin-top:10px;background:#fffde7;border-radius:12px;padding:10px 14px}
+  .skor{position:fixed;bottom:0;left:0;right:0;background:#4e342e;color:#fff;display:flex;align-items:center;gap:14px;padding:10px 16px;z-index:30;flex-wrap:wrap;justify-content:center}
+  .prog{flex:1;min-width:120px;max-width:340px;height:14px;background:rgba(255,255,255,.25);border-radius:7px;overflow:hidden}
+  .prog div{height:100%;width:0;background:#c5e1a5;transition:width .3s}
+  .btn{font:inherit;border:none;border-radius:999px;padding:8px 18px;font-weight:bold;cursor:pointer;font-size:.9em}
+  .btn.y{background:#c5e1a5;color:#33691e}
+  .btn.w{background:#fff;color:#4e342e}
+  #hasil{display:none;background:#fff;border:4px solid var(--brown);border-radius:22px;padding:20px;text-align:center;margin:20px 0}
+  #hasil .nilai{font-size:3.4em;font-weight:bold;color:var(--green)}
+  #hasil a{color:var(--blue)}
+  @media (max-width:640px){
+    body{font-size:17px}
+    .opts{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>📖 Ayo Sinau Basa Jawa! 🌴</h1>
+  <p>Persiapan Tes Kelas 2 SD · Waca materine dhisik, banjur garap latihane ya! 💪</p>
+</header>
+
+<nav>
+  <a href="#bab1" style="background:var(--orange)">1. Crita Fabel</a>
+  <a href="#bab2" style="background:var(--blue)">2. Kagiyatan Padinan</a>
+  <a href="#bab3" style="background:var(--green)">3. Tembang Dolanan</a>
+  <a href="#bab4" style="background:var(--purple)">4. Basa Krama</a>
+  <a href="#latihan" style="background:#4e342e">✍️ Latihan Soal</a>
+</nav>
+
+<main>
+
+<div class="howto">
+  <b>📌 Cara sinau dina iki (cara belajar hari ini):</b>
+  <ol>
+    <li>Waca materi <b>Bab 1 nganti Bab 4</b> alon-alon, ditemani Bapak/Ibu.</li>
+    <li>Garap <b>Latihan Soal</b> ing ngisor. Klik wangsulan sing bener.</li>
+    <li>Yen salah, waca katerangane. Pungkasan, klik <b>"Delok Bijiku"</b> supaya ngerti materi sing kudu diwaca maneh.</li>
+  </ol>
+  <div class="id">Tulisan miring abu-abu = terjemahan bahasa Indonesia, supaya lebih mudah dipahami.</div>
+</div>
+
+<!-- ================= BAB 1 ================= -->
+<div class="bab" id="bab1" style="background:var(--orange)">🦊 Bab 1 · Crita Fabel</div>
+
+<div class="topik" id="k2" style="border-color:var(--orange)">
+  <h3><span class="no" style="background:var(--orange)">2</span> Apa Iku Crita Fabel? Kepriye Irah-irahane?</h3>
+  <p><b>Crita fabel</b> yaiku crita sing paragane <b>kewan</b>. Kewan-kewan mau bisa <b>guneman lan tumindak kaya manungsa</b>.
+  <br><span class="id">Cerita fabel = cerita yang tokohnya hewan yang bisa berbicara dan bertingkah seperti manusia.</span></p>
+  <p><b>Irah-irahan</b> = judul. Irah-irahan crita fabel biasane ana <b>jeneng kewane</b>.</p>
+  <div class="row">
+    <div class="cardmini"><b>✅ Fabel</b>Kancil Nyolong Timun<br>Kancil lan Baya<br>Semut lan Manuk Dara<br>Kura-kura lan Terwelu<br>Gajah lan Semut</div>
+    <div class="cardmini"><b>❌ Dudu fabel</b>Plesir menyang Pantai<br>Ibu Tindak Pasar<br>Resik-resik Omah<br>Upacara Bendera<br>Dina Minggu</div>
+  </div>
+  <div class="ingat">Yen irah-irahane ana <b>jeneng kewan</b> (kancil, semut, gajah, kethek, baya…), biasane iku <b>crita fabel</b>.</div>
+</div>
+
+<div class="topik" id="k1" style="border-color:var(--orange)">
+  <h3><span class="no" style="background:var(--orange)">1</span> Paraga, Isi, lan Piwulang Becik Crita Fabel</h3>
+  <table class="tb">
+    <tr><th>Tembung Jawa</th><th>Tegese <span class="id">(artinya)</span></th><th>Pitakon sing cocog</th></tr>
+    <tr><td><b>Paraga</b></td><td>tokoh</td><td>Sapa wae sing ana ing crita?</td></tr>
+    <tr><td><b>Watak</b></td><td>sifat tokoh</td><td>Paragane apikan apa ala?</td></tr>
+    <tr><td><b>Isi crita</b></td><td>apa yang terjadi</td><td>Critane nyritakake apa?</td></tr>
+    <tr><td><b>Piwulang becik</b></td><td>amanat / pesan baik</td><td>Apa sing kudu ditiru utawa aja ditiru?</td></tr>
+  </table>
+
+  <div class="wacan">
+    <h4>Semut lan Manuk Dara</h4>
+    <p class="gb">🐜 🍃 🕊️</p>
+    <p>Ing sawijining dina, ana semut lagi ngombe ing pinggir kali. Dumadakan semut kecemplung lan keli ing kali. "Tulung… tulung!" bengoke semut.</p>
+    <p>Manuk dara sing lagi menclok ing wit krungu. Manuk dara banjur methik godhong lan nyemplungake ing cedhake semut. Semut menek godhong mau lan slamet tekan pinggir kali. "Matur nuwun, Manuk Dara," ujare semut.</p>
+    <p>Ora suwe, ana wong mburu arep nembak manuk dara. Semut weruh, banjur nyokot sikile wong mburu. "Aduh!" Wong mburu kaget, tembakane meleset. Manuk dara mabur lan slamet.</p>
+    <p>Wiwit iku, semut lan manuk dara dadi kanca raket.</p>
+  </div>
+  <table class="tb">
+    <tr><th>Paraga</th><td>Semut, Manuk Dara, Wong mburu</td></tr>
+    <tr><th>Watak</th><td>Manuk dara: <b>seneng tetulung</b> (suka menolong)<br>Semut: <b>males budi</b> (membalas kebaikan)<br>Wong mburu: <b>ala</b> (jahat)</td></tr>
+    <tr><th>Isi</th><td>Manuk dara nulungi semut sing keli nganggo godhong. Banjur semut gantian nulungi manuk dara saka wong mburu.</td></tr>
+    <tr><th>Piwulang becik</th><td><span class="hl">Dadi wong kudu seneng tetulung marang liyan. Kabecikan bakal dibales kabecikan.</span></td></tr>
+  </table>
+  <div class="tip">Piwulang becik biasane diwiwiti tembung <b>"Kudu …"</b> utawa <b>"Aja …"</b>. Conto: <i>Aja umuk</i> (jangan sombong), <i>Kudu jujur</i> (harus jujur), <i>Kudu seneng tetulung</i> (harus suka menolong).</div>
+</div>
+
+<div class="topik" id="k8" style="border-color:var(--orange)">
+  <h3><span class="no" style="background:var(--orange)">8</span> Nyritakake Isi Gambar Fabel</h3>
+  <p>Delengen gambare, banjur takon: <b>Sapa</b> paragane? <b>Lagi apa</b>? <b>Ing ngendi</b>?</p>
+  <div class="scene"><div>🦌<small>kancil</small></div><div>🥒🥒<small>timun</small></div><div>🧑‍🌾<small>Pak Tani</small></div></div>
+  <p>➡️ <span class="hl">Kancil lagi nyolong timun ing kebone Pak Tani.</span> <span class="id">(Kancil sedang mencuri timun di kebun Pak Tani.)</span></p>
+  <div class="scene"><div>🐢<small>kura-kura</small></div><div>🐇<small>terwelu</small></div><div>🏁<small>garis finish</small></div></div>
+  <p>➡️ <span class="hl">Kura-kura lan terwelu lagi balapan mlayu.</span> <span class="id">(Kura-kura dan kelinci sedang lomba lari.)</span></p>
+  <div class="ingat">Nyritakake gambar = ngomong <b>sapa + lagi apa + ing ngendi</b>.</div>
+</div>
+
+<!-- ================= BAB 2 ================= -->
+<div class="bab" id="bab2" style="background:var(--blue)">🏠 Bab 2 · Kagiyatan Padinan (Kegiatan Sehari-hari)</div>
+
+<div class="topik" id="k4" style="border-color:var(--blue)">
+  <h3><span class="no" style="background:var(--blue)">4</span> Wektu Nindakake Kagiyatan</h3>
+  <div class="row">
+    <div class="cardmini"><span class="big">🌅</span><b>Esuk</b><small>pagi</small></div>
+    <div class="cardmini"><span class="big">☀️</span><b>Awan</b><small>siang</small></div>
+    <div class="cardmini"><span class="big">🌇</span><b>Sore</b><small>sore</small></div>
+    <div class="cardmini"><span class="big">🌙</span><b>Bengi</b><small>malam</small></div>
+  </div>
+  <table class="tb">
+    <tr><th>Gambar</th><th>Kagiyatan</th><th>Wektune</th></tr>
+    <tr><td class="kg">⏰</td><td>Tangi turu <span class="id">(bangun tidur)</span></td><td><b>Esuk</b></td></tr>
+    <tr><td class="kg">🛏️</td><td>Ngresiki kamar turu, nata kasur, nglempit kemul <span class="id">(merapikan kamar tidur, melipat selimut)</span></td><td><b>Esuk</b>, sawise tangi turu</td></tr>
+    <tr><td class="kg">🧹</td><td>Nyapu omah / nyapu latar <span class="id">(menyapu rumah / halaman)</span></td><td><b>Esuk</b> utawa <b>sore</b></td></tr>
+    <tr><td class="kg">🚿</td><td>Adus <span class="id">(mandi)</span></td><td><b>Esuk</b> lan <b>sore</b></td></tr>
+    <tr><td class="kg">🍳</td><td>Sarapan <span class="id">(makan pagi)</span></td><td><b>Esuk</b></td></tr>
+    <tr><td class="kg">🎒</td><td>Mangkat sekolah <span class="id">(berangkat sekolah)</span></td><td><b>Esuk</b></td></tr>
+    <tr><td class="kg">🏠</td><td>Mulih sekolah <span class="id">(pulang sekolah)</span></td><td><b>Awan</b></td></tr>
+    <tr><td class="kg">📚</td><td>Sinau <span class="id">(belajar)</span></td><td><b>Bengi</b></td></tr>
+    <tr><td class="kg">😴</td><td>Turu <span class="id">(tidur)</span></td><td><b>Bengi</b></td></tr>
+  </table>
+  <div class="ingat">Ngresiki kamar turu, nyapu, lan mangkat sekolah biasane ditindakake <b>esuk</b>.</div>
+</div>
+
+<div class="topik" id="k3" style="border-color:var(--blue)">
+  <h3><span class="no" style="background:var(--blue)">3</span> Isi Wacan Kagiyatan ing Omah</h3>
+  <div class="wacan">
+    <h4>Kagiyatanku Saben Dina</h4>
+    <p class="gb">👧 🛏️ 🚿 🎒 🧹 📚</p>
+    <p>Jenengku Siti. Saben esuk aku tangi jam lima. Sawise tangi, aku ngresiki kamar turu. Aku nglempit kemul lan nata bantal.</p>
+    <p>Banjur aku adus lan sarapan. Jam setengah pitu aku pamit marang ibu, banjur mangkat sekolah.</p>
+    <p>Sore aku mbantu ibu nyapu latar. Bengi aku sinau karo bapak, banjur turu.</p>
+  </div>
+  <table class="tb">
+    <tr><th>Pitakon</th><th>Wangsulan</th></tr>
+    <tr><td>Siti tangi jam pira?</td><td>Jam <b>lima</b></td></tr>
+    <tr><td>Sawise tangi, Siti nindakake apa?</td><td><b>Ngresiki kamar turu</b> (nglempit kemul, nata bantal)</td></tr>
+    <tr><td>Sore Siti mbantu ibu apa?</td><td><b>Nyapu latar</b></td></tr>
+    <tr><td>Bengi Siti nindakake apa?</td><td><b>Sinau karo bapak</b>, banjur turu</td></tr>
+  </table>
+  <div class="tip">Yen ana pitakon bab wacan, <b>goleki tembunge ing wacan</b> (cari kata yang sama di bacaan), mesthi wangsulane ana ing kono.</div>
+</div>
+
+<div class="topik" id="k10" style="border-color:var(--blue)">
+  <h3><span class="no" style="background:var(--blue)">10</span> Isi, Paraga, lan Watak Crita Kagiyatan Padinan</h3>
+  <div class="wacan">
+    <h4>Dimas lan Rara</h4>
+    <p class="gb">👦 👧 👩</p>
+    <p>Esuk-esuk Dimas wis tangi. Dimas langsung nata kasur lan nglempit kemule dhewe. Adhine, Rara, isih turu.</p>
+    <p>"Rara, ayo tangi. Mengko telat sekolah," ujare Dimas. Rara tangi karo nggresula, "Aku isih ngantuk, Mas."</p>
+    <p>Sawise adus lan sarapan, Dimas mbantu Rara nata buku ing tase. Ibu mesem ndeleng Dimas. "Dimas pancen bocah sregep lan seneng tetulung," ujare Ibu.</p>
+  </div>
+  <table class="tb">
+    <tr><th>Paraga</th><td>Dimas, Rara, Ibu</td></tr>
+    <tr><th>Watak</th><td>Dimas: <b>sregep</b> lan <b>seneng tetulung</b><br>Rara: <b>kesed</b> (isih males tangi)<br>Ibu: <b>apikan</b></td></tr>
+    <tr><th>Isi</th><td>Dimas tangi esuk, nata kasur dhewe, nangekake adhine, lan mbantu Rara nata buku.</td></tr>
+  </table>
+  <p><b>Tembung watak sing kudu diapalake:</b></p>
+  <div class="row">
+    <div class="cardmini">😊 <b>sregep</b><small>rajin</small></div>
+    <div class="cardmini">😴 <b>kesed</b><small>malas</small></div>
+    <div class="cardmini">🤝 <b>seneng tetulung</b><small>suka menolong</small></div>
+    <div class="cardmini">😇 <b>apikan</b><small>baik hati</small></div>
+    <div class="cardmini">✋ <b>jujur</b><small>jujur</small></div>
+    <div class="cardmini">😤 <b>umuk</b><small>sombong</small></div>
+    <div class="cardmini">😈 <b>nakal</b><small>nakal</small></div>
+  </div>
+</div>
+
+<!-- ================= BAB 3 ================= -->
+<div class="bab" id="bab3" style="background:var(--green)">🎵 Bab 3 · Tembang Dolanan</div>
+
+<div class="topik" id="k9" style="border-color:var(--green)">
+  <h3><span class="no" style="background:var(--green)">9</span> Pangertene Tembang Dolanan</h3>
+  <p><span class="hl"><b>Tembang dolanan</b> yaiku tembang (lagu) sing dinyanyekake bocah-bocah nalika dolanan.</span>
+  <br><span class="id">Tembang dolanan = lagu yang dinyanyikan anak-anak saat bermain.</span></p>
+  <p>Cirine: basane <b>gampang</b>, isine <b>nyenengake</b>, lan ngemot <b>piwulang becik</b>.</p>
+  <p><b>Conto tembang dolanan:</b> Witing Klapa · Gundhul-Gundhul Pacul · Cublak-Cublak Suweng · Menthog-Menthog · Padhang Bulan · Kupu Kuwi · Jaranan · Sluku-Sluku Bathok · Lir-ilir</p>
+  <div class="ingat"><b>Dudu</b> tembang dolanan Jawa: Indonesia Raya, Garuda Pancasila (lagu nasional), Balonku, Pelangi-Pelangi (lagu anak bahasa Indonesia).</div>
+</div>
+
+<div class="topik" id="k5" style="border-color:var(--green)">
+  <h3><span class="no" style="background:var(--green)">5</span> Tembang Witing Klapa</h3>
+  <p><b>Witing klapa</b> tegese <b>wit klapa</b> <span class="id">(pohon kelapa)</span>.</p>
+  <p>📖 Waca lirik tembang <b>Witing Klapa</b> ing buku Basa Jawa, banjur sinau isi lan piwulange ing ngisor iki.</p>
+  <p><b>Isi tembang:</b> nyritakake <b>wit klapa</b> sing akeh banget paedahe (manfaatnya). Meh kabeh perangan wit klapa bisa digunakake:</p>
+  <div class="row">
+    <div class="cardmini"><span class="big">🥥</span><b>Woh (krambil)</b><small>banyune diombe, daginge kanggo santen</small></div>
+    <div class="cardmini"><span class="big">🌿</span><b>Godhong (blarak)</b><small>sada-ne kanggo sapu sada (sapu lidi); janur kanggo ketupat</small></div>
+    <div class="cardmini"><span class="big">🪵</span><b>Wit (glugu)</b><small>kanggo kayu omah</small></div>
+    <div class="cardmini"><span class="big">🥄</span><b>Bathok</b><small>kanggo siwur (gayung) lan irus</small></div>
+  </div>
+  <p><b>Piwulang becik (amanat):</b> <span class="hl">Dadi bocah kudu <b>migunani</b> (bermanfaat) kanggo wong liya, kaya wit klapa.</span></p>
+</div>
+
+<div class="topik" id="k6" style="border-color:var(--green)">
+  <h3><span class="no" style="background:var(--green)">6</span> Tembang Dolanan sing Ngenalake Lingkungan</h3>
+  <p>Ana tembang dolanan sing isine ngenalake <b>alam lan lingkungan</b> ing sakubenge awake dhewe: tetuwuhan, kewan, lan langit.</p>
+  <table class="tb">
+    <tr><th>Tembang</th><th>Ngenalake bab</th></tr>
+    <tr><td>🌴 <b>Witing Klapa</b></td><td>tetuwuhan: wit klapa</td></tr>
+    <tr><td>🦆 <b>Menthog-Menthog</b></td><td>kewan: menthog (entok)</td></tr>
+    <tr><td>🦋 <b>Kupu Kuwi</b></td><td>kewan: kupu (kupu-kupu)</td></tr>
+    <tr><td>🌕 <b>Padhang Bulan</b></td><td>alam: rembulan sing padhang ing wayah bengi</td></tr>
+    <tr><td>🌾 <b>Lir-ilir</b></td><td>tetanduran ing sawah</td></tr>
+  </table>
+  <div class="tip">Tembang sing ana jeneng <b>kewan, wit, utawa rembulan</b> biasane ngenalake lingkungan.</div>
+</div>
+
+<!-- ================= BAB 4 ================= -->
+<div class="bab" id="bab4" style="background:var(--purple)">🙏 Bab 4 · Basa Krama</div>
+
+<div class="topik" id="k7" style="border-color:var(--purple)">
+  <h3><span class="no" style="background:var(--purple)">7</span> Basa Krama: maca, teka, maem</h3>
+  <p><b>Basa ngoko</b> kanggo guneman karo <b>kanca</b> utawa sing luwih enom.<br>
+     <b>Basa krama</b> kanggo guneman karo <b>wong tuwa</b>: bapak, ibu, simbah, bu guru, pak guru.</p>
+  <table class="tb">
+    <tr><th>Ngoko</th><th>Krama <span class="id">(kanggo wong tuwa)</span></th><th>Tegese</th></tr>
+    <tr><td>maca</td><td class="kr">maos</td><td>membaca</td></tr>
+    <tr><td>teka</td><td class="kr">rawuh <span class="id">(utawa dugi)</span></td><td>datang</td></tr>
+    <tr><td>maem / mangan</td><td class="kr">dhahar</td><td>makan</td></tr>
+  </table>
+  <p><b>Conto ukara (contoh kalimat):</b></p>
+  <ul>
+    <li>📰 Bapak lagi <span class="kr">maos</span> koran. <span class="id">(Bapak sedang membaca koran.)</span></li>
+    <li>👩‍🏫 Bu Guru wis <span class="kr">rawuh</span> ing sekolah. <span class="id">(Bu Guru sudah datang di sekolah.)</span></li>
+    <li>👵 Simbah lagi <span class="kr">dhahar</span> gedhang. <span class="id">(Nenek sedang makan pisang.)</span></li>
+  </ul>
+  <div class="ingat">Tembung <b>maos, rawuh, dhahar</b> kanggo <b>wong tuwa</b>, <b>ora</b> kanggo awake dhewe lan <b>ora</b> kanggo kewan.<br>
+  ❌ <i>Aku dhahar sega</i> &nbsp; ❌ <i>Kucing dhahar iwak</i> &nbsp; ✅ <i>Simbah dhahar sega</i></div>
+  <div class="tip">Bonus tembung krama: turu → <b>sare</b> · adus → <b>siram</b> · mulih → <b>kondur</b> · lunga → <b>tindak</b> · ngombe → <b>ngunjuk</b></div>
+</div>
+
+<!-- ================= LATIHAN ================= -->
+<div class="bab" id="latihan" style="background:#4e342e">✍️ Latihan Soal</div>
+<p>Klik wangsulan sing bener. Yen wis diklik, ora bisa diganti. Semangat! 🌟</p>
+<div id="soal"></div>
+<div id="hasil"></div>
+
+</main>
+
+<div class="skor">
+  <span>✅ Bener: <b id="sb">0</b></span>
+  <span>📝 Digarap: <b id="sd">0</b>/<b id="st">0</b></span>
+  <div class="prog"><div id="pg"></div></div>
+  <button class="btn y" onclick="lihatNilai()">Delok Bijiku</button>
+  <button class="btn w" onclick="ulangi()">Baleni</button>
+</div>
+
+<script>
+const W = {
+  semut: `<div class="wacan"><h4>Semut lan Manuk Dara</h4><p class="gb">🐜 🍃 🕊️</p>
+    <p>Ing sawijining dina, ana semut lagi ngombe ing pinggir kali. Dumadakan semut kecemplung lan keli ing kali. "Tulung… tulung!" bengoke semut.</p>
+    <p>Manuk dara sing lagi menclok ing wit krungu. Manuk dara banjur methik godhong lan nyemplungake ing cedhake semut. Semut menek godhong mau lan slamet tekan pinggir kali. "Matur nuwun, Manuk Dara," ujare semut.</p>
+    <p>Ora suwe, ana wong mburu arep nembak manuk dara. Semut weruh, banjur nyokot sikile wong mburu. "Aduh!" Wong mburu kaget, tembakane meleset. Manuk dara mabur lan slamet.</p>
+    <p>Wiwit iku, semut lan manuk dara dadi kanca raket.</p></div>`,
+  kancil: `<div class="wacan"><h4>Kancil lan Keong</h4><p class="gb">🦌 🐌</p>
+    <p>Kancil iku kewan sing mlayune banter. Kancil umuk, "Ora ana kewan sing bisa ngalahake aku!" Kancil banjur ngece keong, "Keong, mlakumu alon banget!"</p>
+    <p>Keong ora nesu. Keong ngajak kancil balapan ing pinggir kali. Sadurunge balapan, keong ngajak kanca-kancane ndhelik ing pinggir kali, saka wiwitan nganti pungkasan dalan.</p>
+    <p>Balapan diwiwiti. Kancil mlayu banter. "Keong, kowe ana ngendi?" Ana keong mangsuli saka ngarep, "Aku ana ing ngarepmu!" Kancil kaget lan mlayu luwih banter. Saben nyeluk, mesthi ana keong ing ngarepe.</p>
+    <p>Pungkasane kancil kesel banget lan kalah. Kancil isin lan janji ora bakal umuk maneh.</p></div>`,
+  siti: `<div class="wacan"><h4>Kagiyatanku Saben Dina</h4><p class="gb">👧 🛏️ 🚿 🎒 🧹 📚</p>
+    <p>Jenengku Siti. Saben esuk aku tangi jam lima. Sawise tangi, aku ngresiki kamar turu. Aku nglempit kemul lan nata bantal.</p>
+    <p>Banjur aku adus lan sarapan. Jam setengah pitu aku pamit marang ibu, banjur mangkat sekolah.</p>
+    <p>Sore aku mbantu ibu nyapu latar. Bengi aku sinau karo bapak, banjur turu.</p></div>`,
+  dimas: `<div class="wacan"><h4>Dimas lan Rara</h4><p class="gb">👦 👧 👩</p>
+    <p>Esuk-esuk Dimas wis tangi. Dimas langsung nata kasur lan nglempit kemule dhewe. Adhine, Rara, isih turu.</p>
+    <p>"Rara, ayo tangi. Mengko telat sekolah," ujare Dimas. Rara tangi karo nggresula, "Aku isih ngantuk, Mas."</p>
+    <p>Sawise adus lan sarapan, Dimas mbantu Rara nata buku ing tase. Ibu mesem ndeleng Dimas. "Dimas pancen bocah sregep lan seneng tetulung," ujare Ibu.</p></div>`
+};
+function sc(items){ return '<div class="scene">' + items.map(x => `<div>${x[0]}<small>${x[1]}</small></div>`).join('') + '</div>'; }
+
+const Q = [
+  {w:'semut', k:1, q:'Paraga ing crita <b>Semut lan Manuk Dara</b> yaiku …', o:['Semut, manuk dara, lan wong mburu','Kancil lan keong','Semut lan gajah','Manuk dara lan kancil'], a:0, b:'Sing ana ing crita: semut, manuk dara, lan wong mburu.'},
+  {k:1, q:'Sing nulungi semut nalika keli ing kali yaiku …', o:['Wong mburu','Manuk dara','Iwak','Kancil'], a:1, b:'Manuk dara nulungi semut nganggo godhong.'},
+  {k:1, q:'Manuk dara nulungi semut nganggo …', o:['watu','tali','kayu gedhe','godhong'], a:3, b:'"Manuk dara banjur methik godhong lan nyemplungake ing cedhake semut."'},
+  {k:1, q:'Piwulang becik (amanat) crita <b>Semut lan Manuk Dara</b> yaiku …', o:['Aja seneng dolanan ing kali','Kudu seneng tetulung marang liyan','Aja mangan akeh-akeh','Kudu tangi esuk'], a:1, b:'Manuk dara lan semut padha tetulungan. Kabecikan dibales kabecikan.'},
+  {k:1, q:'Watake <b>manuk dara</b> ing crita kasebut yaiku …', o:['umuk','kesed','seneng tetulung','nakal'], a:2, b:'Manuk dara gelem nulungi semut sing keli → seneng tetulung.'},
+  {w:'kancil', k:1, q:'Paraga ing crita <b>Kancil lan Keong</b> yaiku …', o:['Kancil lan baya','Kancil lan keong','Keong lan semut','Kancil lan gajah'], a:1, b:'Paragane kancil lan keong (sakanca-kancane).'},
+  {k:1, q:'Watake <b>kancil</b> ing crita kasebut yaiku …', o:['umuk (sombong)','sabar','seneng tetulung','jujur'], a:0, b:'Kancil kandha "Ora ana kewan sing bisa ngalahake aku!" lan ngece keong → umuk.'},
+  {k:1, q:'Sapa sing menang balapan?', o:['Kancil','Kancil lan keong bareng','Ora ana','Keong'], a:3, b:'Pungkasane kancil kesel banget lan kalah. Sing menang keong.'},
+  {k:1, q:'Piwulang becik crita <b>Kancil lan Keong</b> yaiku …', o:['Kudu mlayu banter','Aja dolanan ing kali','Aja umuk lan ngece kanca','Kudu mangan sayuran'], a:2, b:'Kancil kalah amarga umuk lan ngece keong. Mula aja umuk.'},
+  {k:2, q:'Irah-irahan ing ngisor iki sing kalebu <b>crita fabel</b> yaiku …', o:['Plesir menyang Pantai','Kancil Nyolong Timun','Ibu Tindak Pasar','Dina Minggu'], a:1, b:'"Kancil Nyolong Timun" paragane kewan (kancil) → fabel.'},
+  {k:2, q:'Irah-irahan sing kalebu <b>crita fabel</b> yaiku …', o:['Resik-resik Omah','Upacara Bendera','Mangkat Sekolah','Gajah lan Semut'], a:3, b:'Ana jeneng kewan: gajah lan semut → fabel.'},
+  {k:2, q:'Crita fabel yaiku crita sing paragane …', o:['wong tuwa','kewan sing bisa guneman kaya manungsa','guru lan murid','raja lan ratu'], a:1, b:'Fabel = crita kewan sing tumindak kaya manungsa.'},
+  {k:8, q:'Delengen gambar! Gambar iki nyritakake …' + sc([['🐢','kura-kura'],['🐇','terwelu'],['🏁','garis finish']]), o:['Kura-kura lan terwelu lagi balapan','Kura-kura lan terwelu lagi turu','Terwelu lagi mangan wortel','Kura-kura lagi adus'], a:0, b:'Ana kura-kura, terwelu, lan garis finish → lagi balapan.'},
+  {k:8, q:'Delengen gambar! Gambar iki nyritakake …' + sc([['🦌','kancil'],['🥒🥒','timun'],['🧑‍🌾','Pak Tani']]), o:['Kancil lagi nandur pari','Pak Tani mangan timun karo kancil','Kancil lagi nyolong timun ing kebone Pak Tani','Kancil lagi turu ing omah'], a:2, b:'Kancil njupuk timun duweke Pak Tani tanpa pamit → nyolong timun.'},
+  {k:8, q:'Delengen gambar! Gambar iki nyritakake …' + sc([['🌊🐜','semut keli'],['🍃','godhong'],['🕊️','manuk dara']]), o:['Semut lagi mangan gula','Manuk dara nulungi semut sing keli','Manuk dara mabur menyang omah','Semut lagi turu'], a:1, b:'Semut keli ing banyu, manuk dara menehi godhong → nulungi semut.'},
+
+  {w:'siti', k:3, q:'Siti tangi jam …', o:['lima','pitu','sanga','rolas'], a:0, b:'"Saben esuk aku tangi jam lima."'},
+  {k:3, q:'Sawise tangi, Siti …', o:['dolanan','ngresiki kamar turu','nonton TV','turu maneh'], a:1, b:'"Sawise tangi, aku ngresiki kamar turu."'},
+  {k:3, q:'Sore, Siti mbantu ibu …', o:['masak','umbah-umbah','nyapu latar','blanja'], a:2, b:'"Sore aku mbantu ibu nyapu latar."'},
+  {k:3, q:'Bengi, Siti …', o:['sinau karo bapak','dolanan bal','mangkat sekolah','nyapu'], a:0, b:'"Bengi aku sinau karo bapak, banjur turu."'},
+  {k:4, q:'<span class="big">🧹</span><br>Nyapu latar biasane ditindakake wayah …', o:['bengi','esuk','tengah wengi'], a:1, b:'Nyapu ditindakake esuk (utawa sore), ora bengi.'},
+  {k:4, q:'<span class="big">🎒🏫</span><br>Mangkat sekolah ditindakake wayah …', o:['esuk','sore','bengi'], a:0, b:'Mangkat sekolah wayah esuk.'},
+  {k:4, q:'<span class="big">🛏️</span><br>Ngresiki kamar turu (nata kasur, nglempit kemul) ditindakake …', o:['bengi nalika turu','awan ing sekolah','esuk sawise tangi turu'], a:2, b:'Sawise tangi turu esuk, kamar turu langsung diresiki.'},
+  {k:4, q:'<span class="big">😴🌙</span><br>Turu ing kasur ditindakake wayah …', o:['esuk','awan','bengi'], a:2, b:'Turu wayah bengi.'},
+  {k:4, q:'Tembung <b>"esuk"</b> ing basa Indonesia tegese …', o:['malam','siang','sore','pagi'], a:3, b:'Esuk = pagi, awan = siang, sore = sore, bengi = malam.'},
+
+  {w:'dimas', k:10, q:'Paraga ing crita <b>Dimas lan Rara</b> yaiku …', o:['Dimas, Rara, lan Ibu','Siti lan Bapak','Kancil lan Keong','Dimas lan Pak Guru'], a:0, b:'Sing ana ing crita: Dimas, Rara, lan Ibu.'},
+  {k:10, q:'Watake <b>Dimas</b> yaiku …', o:['kesed','umuk','sregep lan seneng tetulung','nakal'], a:2, b:'Dimas tangi esuk, nata kasur dhewe, lan mbantu adhine.'},
+  {k:10, q:'Watake <b>Rara</b> ing crita yaiku …', o:['sregep','kesed (isih males tangi)','umuk','seneng tetulung'], a:1, b:'Rara isih turu lan nggresula "Aku isih ngantuk" → kesed.'},
+  {k:10, q:'Dimas mbantu Rara …', o:['nata buku ing tas','masak','nyapu','adus'], a:0, b:'"Dimas mbantu Rara nata buku ing tase."'},
+  {k:10, q:'Tembung <b>"sregep"</b> tegese …', o:['malas','rajin','sombong','nakal'], a:1, b:'Sregep = rajin. Kesed = malas. Umuk = sombong.'},
+
+  {k:9, q:'Tembang dolanan yaiku …', o:['crita bab kewan','tembang kanggo upacara','tembang sing dinyanyekake bocah-bocah nalika dolanan','dongeng bab raja'], a:2, b:'Tembang dolanan = lagu sing dinyanyekake bocah nalika dolanan.'},
+  {k:9, q:'Ing ngisor iki sing kalebu <b>tembang dolanan</b> yaiku …', o:['Indonesia Raya','Gundhul-Gundhul Pacul','Balonku','Pelangi-Pelangi'], a:1, b:'Gundhul-Gundhul Pacul tembang dolanan Jawa. Liyane lagu basa Indonesia.'},
+  {k:5, q:'<b>"Witing klapa"</b> tegese …', o:['pohon kelapa','buah kelapa','daun kelapa','air kelapa'], a:0, b:'Wit = pohon, klapa = kelapa.'},
+  {k:5, q:'Tembang <b>Witing Klapa</b> nyritakake bab …', o:['wit pelem','kewan kancil','wit klapa sing akeh paedahe','sekolah'], a:2, b:'Witing Klapa nyritakake wit klapa sing akeh paedahe.'},
+  {k:5, q:'Piwulang becik tembang <b>Witing Klapa</b> yaiku …', o:['Aja menek wit klapa','Dadi bocah kudu migunani kanggo wong liya, kaya wit klapa','Kudu mangan klapa saben dina','Aja seneng dolanan'], a:1, b:'Wit klapa akeh paedahe. Mula awake dhewe uga kudu migunani kanggo wong liya.'},
+  {k:5, q:'Perangan wit klapa sing kanggo gawe <b>sapu sada (sapu lidi)</b> yaiku …', o:['bathok','banyu klapa','godhong (blarak)','oyod'], a:2, b:'Sada (lidi) asale saka godhong klapa (blarak).'},
+  {k:6, q:'Tembang dolanan sing ngenalake lingkungan (kewan) yaiku …', o:['Menthog-Menthog','Indonesia Raya','Garuda Pancasila','Balonku'], a:0, b:'Menthog-Menthog nyritakake kewan menthog (entok).'},
+  {k:6, q:'Tembang dolanan sing ngenalake alam, yaiku <b>rembulan</b> ing wayah bengi, yaiku …', o:['Cublak-Cublak Suweng','Gundhul-Gundhul Pacul','Sluku-Sluku Bathok','Padhang Bulan'], a:3, b:'Padhang Bulan = bulan yang terang.'},
+  {k:6, q:'Tembang <b>Kupu Kuwi</b> ngenalake kewan …', o:['pitik','kupu','sapi','iwak'], a:1, b:'Kupu = kupu-kupu.'},
+
+  {k:7, q:'Basa krama tembung <b>maca</b> yaiku …', o:['maos','dhahar','rawuh','sare'], a:0, b:'Maca → maos.'},
+  {k:7, q:'Basa krama tembung <b>teka</b> yaiku …', o:['tindak','siram','rawuh','sare'], a:2, b:'Teka → rawuh (utawa dugi).'},
+  {k:7, q:'Basa krama tembung <b>maem / mangan</b> kanggo wong tuwa yaiku …', o:['ngunjuk','dhahar','maos','rawuh'], a:1, b:'Mangan / maem → dhahar.'},
+  {k:7, q:'Simbah lagi … gedhang. <span class="id">(makan)</span>', o:['mangan','maos','dhahar','rawuh'], a:2, b:'Kanggo simbah (wong tuwa) nganggo krama: dhahar.'},
+  {k:7, q:'Bu Guru wis … ing sekolah. <span class="id">(datang)</span>', o:['rawuh','teka','dhahar','maos'], a:0, b:'Kanggo Bu Guru nganggo krama: rawuh.'},
+  {k:7, q:'Bapak saben esuk … koran. <span class="id">(membaca)</span>', o:['maca','dhahar','rawuh','maos'], a:3, b:'Kanggo Bapak nganggo krama: maos.'},
+  {k:7, q:'Ukara ing ngisor iki sing <b>bener</b> yaiku …', o:['Aku dhahar sega','Kucing dhahar iwak','Simbah dhahar sega','Aku rawuh saka sekolah'], a:2, b:'Dhahar lan rawuh kanggo wong tuwa, ora kanggo awake dhewe utawa kewan.'}
+];
+
+const judul = {1:'Paraga, isi, piwulang crita fabel',2:'Irah-irahan crita fabel',3:'Isi wacan kagiyatan ing omah',4:'Wektu nindakake kagiyatan',5:'Tembang Witing Klapa',6:'Tembang dolanan bab lingkungan',7:'Basa krama: maca, teka, maem',8:'Nyritakake isi gambar fabel',9:'Pangertene tembang dolanan',10:'Paraga & watak crita padinan'};
+
+let ans = {};
+function renderQuiz(){
+  document.getElementById('soal').innerHTML = Q.map((q, i) => `
+    ${q.w ? '<p><b>📖 Wacanen crita iki dhisik, banjur wangsulana pitakon ing ngisore!</b></p>' + W[q.w] : ''}
+    <div class="q" id="q${i}">
+      <div class="qh"><span class="qn">${i + 1}</span><span class="kb">Materi no. ${q.k}</span></div>
+      <div class="qt">${q.q}</div>
+      <div class="opts">${q.o.map((o, j) => `<button class="opt" onclick="jawab(${i},${j})"><span class="lt">${'ABCD'[j]}</span><span>${o}</span></button>`).join('')}</div>
+      <div class="bahas"></div>
+    </div>`).join('');
+  document.getElementById('st').textContent = Q.length;
+}
+function jawab(i, j){
+  if (ans[i] !== undefined) return;
+  ans[i] = j;
+  const q = Q[i], el = document.getElementById('q' + i), bs = el.querySelectorAll('.opt');
+  bs.forEach(b => b.disabled = true);
+  bs[q.a].classList.add('benar');
+  const ok = j === q.a;
+  if (!ok) bs[j].classList.add('salah');
+  const bh = el.querySelector('.bahas');
+  bh.innerHTML = (ok ? '<b>🎉 Pinter, bener!</b> ' : '<b>😅 Durung bener. Wangsulan sing bener: ' + 'ABCD'[q.a] + '.</b> ') + q.b;
+  bh.style.display = 'block';
+  el.classList.add(ok ? 'okq' : 'noq');
+  upd();
+}
+function upd(){
+  const d = Object.keys(ans).length;
+  const b = Object.keys(ans).filter(i => ans[i] === Q[i].a).length;
+  document.getElementById('sb').textContent = b;
+  document.getElementById('sd').textContent = d;
+  document.getElementById('pg').style.width = (d / Q.length * 100) + '%';
+}
+function lihatNilai(){
+  const d = Object.keys(ans).length;
+  const benar = Object.keys(ans).filter(i => ans[i] === Q[i].a).length;
+  const nilai = Math.round(benar / Q.length * 100);
+  const salahK = [...new Set(Q.map((q, i) => (ans[i] !== q.a) ? q.k : null).filter(x => x))].sort((a, b) => a - b);
+  const pesan = nilai >= 90 ? '🏆 Apik banget! Kowe wis siap tes sesuk!' :
+                nilai >= 75 ? '🌟 Apik! Sethithik maneh sampurna.' :
+                nilai >= 50 ? '👍 Lumayan! Ayo waca maneh materi sing isih salah.' :
+                              '💪 Aja nyerah! Waca materine maneh, banjur baleni.';
+  let h = `<div>Bijimu (nilaimu)</div><div class="nilai">${nilai}</div><div>Bener ${benar} saka ${Q.length} soal (${d} digarap)</div><p><b>${pesan}</b></p>`;
+  h += salahK.length
+    ? '<p>📚 Materi sing kudu diwaca maneh:</p><p>' + salahK.map(k => `<a href="#k${k}">No. ${k} – ${judul[k]}</a>`).join('<br>') + '</p>'
+    : '<p>✨ Bener kabeh! Hebat! ✨</p>';
+  const el = document.getElementById('hasil');
+  el.innerHTML = h; el.style.display = 'block';
+  el.scrollIntoView({behavior: 'smooth', block: 'center'});
+}
+function ulangi(){
+  ans = {}; renderQuiz(); upd();
+  document.getElementById('hasil').style.display = 'none';
+  document.getElementById('latihan').scrollIntoView({behavior: 'smooth'});
+}
+renderQuiz(); upd();
+</script>
+</body>
+</html>
